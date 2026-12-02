@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="校园共享庭院插画：折形雨棚、台阶坐凳与树池">
+  <defs>
+    <linearGradient id="c4sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8F2E3"/>
+      <stop offset="1" stop-color="#EDE2C9"/>
+    </linearGradient>
+    <linearGradient id="c4pave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E1D8C2"/>
+      <stop offset="1" stop-color="#D2C7AB"/>
+    </linearGradient>
+    <linearGradient id="c4roof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F0E2"/>
+      <stop offset="1" stop-color="#DCD4BF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#c4sky)"/>
+
+  <!-- building block behind -->
+  <rect x="60" y="130" width="420" height="420" fill="#E3D9C1"/>
+  <rect x="60" y="130" width="420" height="46" fill="#D8CDB2"/>
+  <g fill="#C6B99A" opacity="0.9">
+    <rect x="108" y="212" width="64" height="86"/>
+    <rect x="204" y="212" width="64" height="86"/>
+    <rect x="300" y="212" width="64" height="86"/>
+    <rect x="108" y="342" width="64" height="86"/>
+    <rect x="204" y="342" width="64" height="86"/>
+    <rect x="300" y="342" width="64" height="86"/>
+    <rect x="396" y="212" width="40" height="86"/>
+  </g>
+  <rect x="700" y="196" width="440" height="354" fill="#E7DDC6"/>
+  <rect x="700" y="196" width="440" height="40" fill="#DCD1B7"/>
+  <g fill="#CDBF9F" opacity="0.9">
+    <rect x="748" y="278" width="58" height="76"/>
+    <rect x="838" y="278" width="58" height="76"/>
+    <rect x="928" y="278" width="58" height="76"/>
+    <rect x="1018" y="278" width="58" height="76"/>
+    <rect x="748" y="392" width="58" height="76"/>
+    <rect x="838" y="392" width="58" height="76"/>
+  </g>
+
+  <!-- paving -->
+  <rect x="0" y="550" width="1200" height="350" fill="url(#c4pave)"/>
+  <g stroke="#BFB195" stroke-width="1.4" opacity="0.55">
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+    <line x1="0" y1="664" x2="1200" y2="664"/>
+    <line x1="0" y1="742" x2="1200" y2="742"/>
+    <line x1="0" y1="840" x2="1200" y2="840"/>
+    <line x1="260" y1="550" x2="230" y2="900"/>
+    <line x1="520" y1="550" x2="510" y2="900"/>
+    <line x1="780" y1="550" x2="800" y2="900"/>
+    <line x1="1040" y1="550" x2="1070" y2="900"/>
+  </g>
+
+  <!-- folded canopy -->
+  <g>
+    <polygon points="120,352 470,206 470,272 120,420" fill="url(#c4roof)"/>
+    <polygon points="470,206 760,252 760,318 470,272" fill="#D4CBB5"/>
+    <polygon points="120,352 470,206 470,222 120,368" fill="#FFFDF4" opacity="0.8"/>
+    <polygon points="470,206 760,252 760,268 470,222" fill="#FFFDF4" opacity="0.65"/>
+    <polygon points="120,420 470,272 470,286 120,434" fill="#A99C80"/>
+    <polygon points="470,272 760,318 760,332 470,286" fill="#9C8F73"/>
+    <g fill="#8E8F7B">
+      <rect x="156" y="416" width="14" height="220"/>
+      <rect x="458" y="268" width="16" height="318"/>
+      <rect x="744" y="312" width="14" height="272"/>
+    </g>
+  </g>
+
+  <!-- stepped seating -->
+  <g>
+    <rect x="300" y="640" width="520" height="26" fill="#C6A377"/>
+    <rect x="300" y="640" width="520" height="8" fill="#D5B489"/>
+    <rect x="300" y="680" width="520" height="26" fill="#BE9B6F"/>
+    <rect x="300" y="680" width="520" height="8" fill="#CFAC80"/>
+    <rect x="300" y="720" width="520" height="26" fill="#B6936A"/>
+    <rect x="300" y="720" width="520" height="8" fill="#C7A478"/>
+  </g>
+
+  <!-- tree planters -->
+  <g>
+    <rect x="180" y="612" width="96" height="44" fill="#CFC3A8"/>
+    <rect x="180" y="612" width="96" height="10" fill="#DED3B8"/>
+    <g stroke="#6D5738" stroke-width="9" stroke-linecap="round" fill="none">
+      <path d="M228 612 C 224 560 220 528 210 500"/>
+    </g>
+    <g fill="#7C8B5A">
+      <ellipse cx="212" cy="478" rx="52" ry="36"/>
+      <ellipse cx="248" cy="492" rx="40" ry="28"/>
+      <ellipse cx="188" cy="502" rx="34" ry="22"/>
+    </g>
+    <g fill="#8FA06A" opacity="0.85">
+      <ellipse cx="222" cy="464" rx="30" ry="20"/>
+    </g>
+  </g>
+
+  <!-- people -->
+  <g fill="#33362E">
+    <g opacity="0.9">
+      <circle cx="430" cy="596" r="12"/>
+      <path d="M418 611 h24 l6 66 h-11 l-4 -36 -4 36 h-11 z"/>
+      <path d="M421 677 l7 34 h9 l-2 -34 z"/>
+      <path d="M441 677 l9 34 h8 l-6 -34 z"/>
+    </g>
+    <g opacity="0.7">
+      <circle cx="600" cy="612" r="10"/>
+      <path d="M590 625 h20 l4 54 h-9 l-3 -28 -3 28 h-9 z"/>
+      <path d="M592 679 l5 28 h7 l-1 -28 z"/>
+      <path d="M607 679 l7 28 h7 l-5 -28 z"/>
+    </g>
+    <g opacity="0.55">
+      <circle cx="668" cy="620" r="8"/>
+      <path d="M660 631 h16 l3 42 h-7 l-2 -22 -2 22 h-7 z"/>
+    </g>
+  </g>
+
+  <!-- shadows -->
+  <g fill="#A1927089" opacity="0.2">
+    <polygon points="474,556 494,556 760,900 640,900"/>
+    <polygon points="760,540 776,540 1080,900 960,900"/>
+    <polygon points="150,566 164,566 380,900 280,900"/>
+  </g>
+</svg>
