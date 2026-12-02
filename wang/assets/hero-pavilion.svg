@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="浅色公共空间建筑插画：混凝土墙体、钢木格栅雨棚，格栅光影落在砂色广场上">
+  <defs>
+    <linearGradient id="hSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7EFDB"/>
+      <stop offset="0.5" stop-color="#EFE3C8"/>
+      <stop offset="1" stop-color="#E4D5B6"/>
+    </linearGradient>
+    <linearGradient id="hWallR" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0" stop-color="#D6C8AB"/>
+      <stop offset="0.55" stop-color="#E3D7BC"/>
+      <stop offset="1" stop-color="#CABA9A"/>
+    </linearGradient>
+    <linearGradient id="hWallL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E7DCC4"/>
+      <stop offset="1" stop-color="#D5C7A9"/>
+    </linearGradient>
+    <linearGradient id="hFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DBCDAF"/>
+      <stop offset="0.45" stop-color="#D2C3A3"/>
+      <stop offset="1" stop-color="#BFAF8D"/>
+    </linearGradient>
+    <linearGradient id="hShadow" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#7E7052" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#7E7052" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="hCanopy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#414A3A"/>
+      <stop offset="1" stop-color="#5E6850"/>
+    </linearGradient>
+    <pattern id="hBoard" width="30" height="20" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="19.4" x2="30" y2="19.4" stroke="#BCAA89" stroke-width="1.1" opacity="0.75"/>
+      <line x1="15" y1="0" x2="15" y2="19.4" stroke="#BCAA89" stroke-width="0.8" opacity="0.35"/>
+    </pattern>
+    <pattern id="hGravel" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="1.1" fill="#B0A080" opacity="0.55"/>
+      <circle cx="11" cy="10" r="0.9" fill="#BAAB8B" opacity="0.5"/>
+      <circle cx="7" cy="13" r="0.7" fill="#A79778" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#hSky)"/>
+
+  <!-- distant skyline -->
+  <g fill="#D8CCB1" opacity="0.85">
+    <rect x="0" y="286" width="128" height="196"/>
+    <rect x="128" y="330" width="94" height="152" fill="#D0C3A7"/>
+    <rect x="222" y="300" width="110" height="182"/>
+    <rect x="1310" y="298" width="130" height="184" fill="#D3C6AA"/>
+    <rect x="1440" y="340" width="160" height="142"/>
+  </g>
+
+  <!-- floor -->
+  <rect x="0" y="482" width="1600" height="418" fill="url(#hFloor)"/>
+  <rect x="0" y="482" width="1600" height="418" fill="url(#hGravel)" opacity="0.65"/>
+
+  <!-- perspective joints -->
+  <g stroke="#A8977A" stroke-width="1.2" opacity="0.4" fill="none">
+    <line x1="820" y1="482" x2="0" y2="900"/>
+    <line x1="820" y1="482" x2="230" y2="900"/>
+    <line x1="820" y1="482" x2="470" y2="900"/>
+    <line x1="820" y1="482" x2="700" y2="900"/>
+    <line x1="820" y1="482" x2="960" y2="900"/>
+    <line x1="820" y1="482" x2="1200" y2="900"/>
+    <line x1="820" y1="482" x2="1450" y2="900"/>
+    <line x1="820" y1="482" x2="1600" y2="760"/>
+  </g>
+  <g stroke="#A8977A" stroke-width="1" opacity="0.3" fill="none">
+    <line x1="0" y1="546" x2="1600" y2="546"/>
+    <line x1="0" y1="630" x2="1600" y2="630"/>
+    <line x1="0" y1="742" x2="1600" y2="742"/>
+    <line x1="0" y1="880" x2="1600" y2="880"/>
+  </g>
+
+  <!-- right wall -->
+  <polygon points="1078,96 1600,54 1600,792 1078,742" fill="url(#hWallR)"/>
+  <polygon points="1078,96 1600,54 1600,792 1078,742" fill="url(#hBoard)"/>
+  <polygon points="1078,96 1104,94 1104,744 1078,742" fill="#B5A281" opacity="0.8"/>
+  <!-- recessed opening -->
+  <polygon points="1248,300 1408,286 1408,560 1248,570" fill="#8E7C5C" opacity="0.55"/>
+  <polygon points="1248,300 1408,286 1408,560 1248,570" fill="none" stroke="#7E6C4E" stroke-width="3" opacity="0.45"/>
+  <polygon points="1256,308 1400,295 1400,368 1256,378" fill="#F2E6C9" opacity="0.28"/>
+
+  <!-- left rear wall -->
+  <polygon points="0,212 500,150 500,584 0,540" fill="url(#hWallL)"/>
+  <polygon points="0,212 500,150 500,584 0,540" fill="url(#hBoard)"/>
+  <polygon points="0,212 500,150 500,206 0,258" fill="#F3EAD4" opacity="0.85"/>
+  <!-- doorway -->
+  <polygon points="96,392 214,376 214,536 96,522" fill="#8B7A5B" opacity="0.42"/>
+  <polygon points="96,392 214,376 214,536 96,522" fill="none" stroke="#8B7A5B" stroke-width="4" opacity="0.5"/>
+  <polygon points="104,400 206,386 206,404 104,418" fill="#EFE3C8" opacity="0.3"/>
+
+  <!-- canopy -->
+  <g>
+    <polygon points="168,104 1110,44 1174,120 232,196" fill="url(#hCanopy)"/>
+    <polygon points="168,104 1110,44 1110,74 168,138" fill="#7F8A66" opacity="0.85"/>
+    <line x1="168" y1="104" x2="1110" y2="44" stroke="#2C3226" stroke-width="8"/>
+    <line x1="232" y1="196" x2="1174" y2="120" stroke="#2C3226" stroke-width="8"/>
+    <g stroke="#333A2B" stroke-width="6" opacity="0.9">
+      <line x1="332" y1="96" x2="392" y2="176"/>
+      <line x1="502" y1="84" x2="562" y2="166"/>
+      <line x1="672" y1="72" x2="732" y2="156"/>
+      <line x1="842" y1="62" x2="902" y2="146"/>
+      <line x1="1012" y1="52" x2="1072" y2="138"/>
+    </g>
+  </g>
+
+  <!-- columns -->
+  <g fill="#A8977A">
+    <rect x="240" y="192" width="18" height="304"/>
+    <rect x="700" y="164" width="15" height="330"/>
+    <rect x="1062" y="146" width="18" height="348"/>
+  </g>
+
+  <!-- slat shadows on the plaza -->
+  <g fill="url(#hShadow)">
+    <polygon points="240,498 262,498 706,900 566,900"/>
+    <polygon points="392,492 414,492 862,900 722,900"/>
+    <polygon points="544,486 566,486 1018,900 878,900"/>
+    <polygon points="700,480 722,480 1178,900 1038,900"/>
+    <polygon points="856,474 878,474 1338,900 1198,900"/>
+    <polygon points="1012,468 1036,468 1500,900 1360,900"/>
+  </g>
+  <polygon points="1078,742 1600,792 1600,900 900,900" fill="#9C8A66" opacity="0.16"/>
+
+  <!-- bench -->
+  <g>
+    <polygon points="300,706 930,668 930,712 300,756" fill="#A47F4D"/>
+    <polygon points="300,756 930,712 930,726 300,772" fill="#83643C"/>
+    <rect x="344" y="752" width="16" height="76" fill="#6F5330"/>
+    <rect x="620" y="736" width="16" height="80" fill="#6F5330"/>
+    <rect x="884" y="720" width="16" height="84" fill="#6F5330"/>
+  </g>
+
+  <!-- planting -->
+  <g fill="#7C8B5A">
+    <ellipse cx="150" cy="656" rx="34" ry="14"/>
+    <ellipse cx="196" cy="642" rx="24" ry="11"/>
+    <ellipse cx="116" cy="640" rx="20" ry="10"/>
+    <ellipse cx="164" cy="622" rx="17" ry="8"/>
+  </g>
+  <g stroke="#59653D" stroke-width="3.4" stroke-linecap="round">
+    <line x1="150" y1="668" x2="146" y2="606"/>
+    <line x1="196" y1="652" x2="200" y2="600"/>
+    <line x1="116" y1="650" x2="110" y2="604"/>
+  </g>
+  <g fill="#8FA06A">
+    <ellipse cx="1010" cy="778" rx="36" ry="15"/>
+    <ellipse cx="1054" cy="762" rx="24" ry="11"/>
+    <ellipse cx="972" cy="760" rx="21" ry="10"/>
+  </g>
+  <g stroke="#59653D" stroke-width="3.4" stroke-linecap="round">
+    <line x1="1010" y1="790" x2="1004" y2="722"/>
+    <line x1="1054" y1="774" x2="1060" y2="716"/>
+    <line x1="972" y1="772" x2="966" y2="720"/>
+  </g>
+
+  <!-- figures -->
+  <g fill="#3A3B31">
+    <g>
+      <circle cx="398" cy="686" r="13"/>
+      <path d="M384 703 h28 l6 72 h-11 l-5 -38 -5 38 h-11 z"/>
+      <path d="M387 775 l7 34 h9 l-2 -34 z"/>
+      <path d="M407 775 l9 34 h9 l-6 -34 z"/>
+    </g>
+    <g opacity="0.82">
+      <circle cx="470" cy="700" r="11"/>
+      <path d="M459 714 h22 l5 62 h-9 l-3 -34 -3 34 h-9 z"/>
+      <path d="M462 776 l6 32 h8 l-1 -32 z"/>
+      <path d="M480 776 l7 32 h8 l-5 -32 z"/>
+    </g>
+  </g>
+
+  <!-- foreground kerb -->
+  <rect x="0" y="878" width="1600" height="22" fill="#B3A281"/>
+  <rect x="0" y="878" width="1600" height="6" fill="#C7B694" opacity="0.8"/>
+</svg>
