@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" width="900" height="1100" role="img" aria-label="俯视工作台插画：图纸、模型块、比例尺与铅笔">
+  <defs>
+    <linearGradient id="desk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D9C6A4"/>
+      <stop offset="0.5" stop-color="#CFBA96"/>
+      <stop offset="1" stop-color="#C4AE89"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCF9F0"/>
+      <stop offset="1" stop-color="#F1EBDB"/>
+    </linearGradient>
+    <linearGradient id="model1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EDE6D4"/>
+      <stop offset="1" stop-color="#D6CCB4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="1100" fill="url(#desk)"/>
+  <rect width="900" height="1100" fill="none" stroke="#B49C74" stroke-width="3" opacity="0.4"/>
+
+  <!-- paper sheet, plan drawing -->
+  <g transform="rotate(-3 400 380)">
+    <rect x="110" y="130" width="520" height="430" fill="url(#paper)"/>
+    <rect x="110" y="130" width="520" height="430" fill="none" stroke="#D6CCB6" stroke-width="2"/>
+    <g stroke="#8C8674" fill="none" stroke-width="2" opacity="0.85">
+      <rect x="150" y="180" width="300" height="200"/>
+      <rect x="150" y="180" width="120" height="90"/>
+      <rect x="270" y="270" width="180" height="110"/>
+      <circle cx="380" cy="240" r="26"/>
+      <line x1="150" y1="420" x2="450" y2="420"/>
+      <line x1="470" y1="180" x2="470" y2="380"/>
+    </g>
+    <g stroke="#B7AE98" stroke-width="1.4" opacity="0.8">
+      <line x1="150" y1="440" x2="450" y2="440"/>
+      <line x1="150" y1="436" x2="150" y2="444"/>
+      <line x1="450" y1="436" x2="450" y2="444"/>
+      <line x1="470" y1="180" x2="470" y2="380"/>
+    </g>
+    <g fill="#9C947E">
+      <rect x="500" y="180" width="86" height="6" opacity="0.7"/>
+      <rect x="500" y="200" width="110" height="6" opacity="0.5"/>
+      <rect x="500" y="220" width="70" height="6" opacity="0.5"/>
+      <rect x="500" y="240" width="96" height="6" opacity="0.45"/>
+      <rect x="500" y="260" width="54" height="6" opacity="0.45"/>
+    </g>
+    <circle cx="560" cy="470" r="22" fill="none" stroke="#C0704B" stroke-width="3" opacity="0.8"/>
+  </g>
+
+  <!-- second sheet with a section sketch -->
+  <g transform="rotate(6 640 640)">
+    <rect x="420" y="600" width="400" height="300" fill="#FBF7EC"/>
+    <rect x="420" y="600" width="400" height="300" fill="none" stroke="#D9CFB9" stroke-width="2"/>
+    <g stroke="#7F8A68" fill="none" stroke-width="3">
+      <path d="M460 830 L 460 740 L 560 700 L 660 740 L 660 830"/>
+      <path d="M460 740 L 520 762 L 560 700"/>
+      <line x1="700" y1="830" x2="700" y2="720"/>
+      <circle cx="700" cy="706" r="14"/>
+    </g>
+    <g stroke="#B5AC96" stroke-width="1.6">
+      <line x1="450" y1="860" x2="790" y2="860"/>
+      <path d="M450 856 L 450 864 M 620 856 L 620 864 M 790 856 L 790 864"/>
+    </g>
+  </g>
+
+  <!-- scale model blocks -->
+  <g>
+    <polygon points="120,760 300,720 430,760 430,900 300,940 120,900" fill="url(#model1)"/>
+    <polygon points="120,760 300,720 430,760 300,800" fill="#F6F1E2"/>
+    <polygon points="120,760 300,800 300,940 120,900" fill="#D8CEB6"/>
+    <polygon points="430,760 300,800 300,940 430,900" fill="#C3B89E"/>
+    <g stroke="#B0A489" stroke-width="1.4" opacity="0.7">
+      <line x1="150" y1="790" x2="270" y2="820"/>
+      <line x1="150" y1="836" x2="270" y2="866"/>
+    </g>
+  </g>
+
+  <!-- ruler -->
+  <g transform="rotate(-14 500 990)">
+    <rect x="360" y="960" width="360" height="46" rx="4" fill="#E8D9BC" stroke="#BFAE8B" stroke-width="2"/>
+    <g stroke="#A08D68" stroke-width="2">
+      <line x1="390" y1="960" x2="390" y2="982"/>
+      <line x1="420" y1="960" x2="420" y2="978"/>
+      <line x1="450" y1="960" x2="450" y2="982"/>
+      <line x1="480" y1="960" x2="480" y2="978"/>
+      <line x1="510" y1="960" x2="510" y2="982"/>
+      <line x1="540" y1="960" x2="540" y2="978"/>
+      <line x1="570" y1="960" x2="570" y2="982"/>
+      <line x1="600" y1="960" x2="600" y2="978"/>
+      <line x1="630" y1="960" x2="630" y2="982"/>
+      <line x1="660" y1="960" x2="660" y2="978"/>
+      <line x1="690" y1="960" x2="690" y2="982"/>
+    </g>
+  </g>
+
+  <!-- pencil -->
+  <g transform="rotate(24 760 330)">
+    <rect x="700" y="318" width="180" height="18" rx="3" fill="#C9A227"/>
+    <polygon points="880,318 916,327 880,336" fill="#E7D9BC"/>
+    <polygon points="908,324 916,327 908,330" fill="#4A4740"/>
+    <rect x="700" y="318" width="20" height="18" rx="3" fill="#B08D2F"/>
+  </g>
+
+  <!-- cup -->
+  <g>
+    <circle cx="170" cy="255" r="46" fill="#EFE8D6" stroke="#C9BFA6" stroke-width="3"/>
+    <circle cx="170" cy="255" r="32" fill="#C8A279" opacity="0.85"/>
+    <circle cx="170" cy="255" r="32" fill="none" stroke="#A98457" stroke-width="2"/>
+  </g>
+
+  <!-- clip / tape -->
+  <rect x="640" y="140" width="120" height="34" rx="6" fill="#F2E7CE" stroke="#D3C4A5" stroke-width="2" transform="rotate(-8 700 157)"/>
+</svg>
