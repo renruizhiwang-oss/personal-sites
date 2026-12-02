@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王仁睿智 · 环境设计｜公共空间 · 展陈 · 景观小品</title>
+<meta name="description" content="王仁睿智的个人作品集：环境设计专业学生，关注公共空间、展陈改造与景观小品。">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23F7F4EC'/%3E%3Crect x='7' y='9' width='18' height='3' rx='1.5' fill='%2325543F'/%3E%3Crect x='7' y='15' width='12' height='3' rx='1.5' fill='%2325543F'/%3E%3Crect x='7' y='21' width='18' height='3' rx='1.5' fill='%23C9A227'/%3E%3C/svg%3E">
+<script>
+  /* 首屏渲染前恢复主题，避免夜间模式闪白 */
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem("wrrz-theme"); } catch (e) {}
+    document.documentElement.setAttribute("data-theme", saved === "night" ? "night" : "light");
+  })();
+</script>
+</head>
+<body>
+<div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#home">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__text">
+        <strong>王仁睿智</strong>
+        <small>环境设计 / WANG RENRUIZHI</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a class="nav__link" href="#home" data-nav="home">首页</a>
+      <a class="nav__link" href="#idea" data-nav="idea">设计理念</a>
+      <a class="nav__link" href="#works" data-nav="works">作品集</a>
+      <a class="nav__link" href="#contact" data-nav="contact">联系方式</a>
+    </nav>
+
+    <div class="header-tools">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="切换夜间主题">
+        <span class="theme-toggle__icon" aria-hidden="true">◐</span>
+        <span class="theme-toggle__label" id="themeLabel">夜间</span>
+      </button>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="打开菜单">
+        <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ================= HERO + 自我介绍 ================= -->
+  <section class="hero" id="home">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow reveal">环境设计 · 公共空间 / 展陈 / 景观小品</p>
+        <h1 class="hero__title reveal" style="--d:80ms">
+          王仁睿智
+          <span class="hero__title-en">WANG RENRUIZHI</span>
+        </h1>
+        <p class="hero__lead reveal" style="--d:160ms">
+          我在城市的缝隙里做小尺度的空间介入——把被忽略的边角、旧厂房和滨水岸线，
+          重新变成人愿意坐下来待一会儿的地方。
+        </p>
+        <p class="hero__body reveal" style="--d:240ms">
+          我是环境设计专业的在读学生，作品集中在公共空间、展陈改造与景观小品三个方向。
+          习惯从一次场地踏勘和 1:50 的手工模型开始：先看清风怎么走、人怎么停、材料怎么旧，
+          再回到图纸和渲染。相信好的公共空间不靠视觉奇观，而靠一段可坐的台阶、
+          一片正好落在椅子上的树荫。
+        </p>
+
+        <ul class="chips reveal" style="--d:300ms" aria-label="技能关键词">
+          <li>场地踏勘</li>
+          <li>1:50 手工模型</li>
+          <li>展陈动线</li>
+          <li>材料与构造</li>
+          <li>图纸表达</li>
+        </ul>
+
+        <div class="hero__actions reveal" style="--d:360ms">
+          <a class="btn btn--solid" href="#works">查看作品集</a>
+          <a class="btn btn--ghost" href="#contact">联系我</a>
+        </div>
+      </div>
+
+      <figure class="hero__aside reveal" style="--d:200ms">
+        <img src="assets/atelier-desk.svg" alt="俯视工作台：摊开的平面图纸、纸板模型块、比例尺与铅笔" width="900" height="1100">
+        <figcaption>工作室桌面 · 图纸、1:50 模型与一把用旧的比例尺</figcaption>
+      </figure>
+    </div>
+
+    <div class="wrap hero__stats reveal" style="--d:120ms">
+      <div class="stat"><strong>04</strong><span>组课题作品</span></div>
+      <div class="stat"><strong>03</strong><span>年图纸训练</span></div>
+      <div class="stat"><strong>12</strong><span>次场地踏勘</span></div>
+      <div class="stat"><strong>1:50</strong><span>工作模型比例</span></div>
+    </div>
+
+    <figure class="hero__banner reveal">
+      <img src="assets/hero-pavilion.svg" alt="公共空间设计插画：混凝土墙体、钢木格栅雨棚，斜向光影落在砂色广场上" width="1600" height="900">
+      <figcaption>公共空间课题 · 雨棚下的一道斜影，是我最常用的开场方式</figcaption>
+    </figure>
+  </section>
+
+  <!-- ================= 设计理念 ================= -->
+  <section class="section" id="idea">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="eyebrow">设计理念 / 03 PRINCIPLES</p>
+        <h2>三条我反复用到的判断</h2>
+        <p class="section__sub">它们不是口号，是每次方案卡住时我会回去核对的三件事。</p>
+      </header>
+
+      <div class="ideas">
+        <article class="idea reveal" style="--d:0ms">
+          <span class="idea__num">01</span>
+          <h3>先做减法</h3>
+          <p>场地里已有的树、墙和坡，能留就不拆，设计的力气花在「少加一点」上。</p>
+        </article>
+        <article class="idea reveal" style="--d:110ms">
+          <span class="idea__num">02</span>
+          <h3>让人有得坐</h3>
+          <p>公共空间的第一功能是停留，一段台阶、一条长凳比概念图更决定成败。</p>
+        </article>
+        <article class="idea reveal" style="--d:220ms">
+          <span class="idea__num">03</span>
+          <h3>材料会变旧</h3>
+          <p>选砖、钢、木，是因为它们会在雨水和人的摩擦里变得更好看，而不是更快坏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 作品集 ================= -->
+  <section class="section section--soft" id="works">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="eyebrow">作品集 / 04 PROJECTS</p>
+        <h2>四组小尺度空间介入</h2>
+        <p class="section__sub">鼠标悬停或将卡片翻转，可以看到场地、面积与设计策略。</p>
+      </header>
+
+      <div class="works">
+        <!-- 01 -->
+        <article class="work reveal" style="--d:0ms">
+          <div class="work__inner" role="button" tabindex="0" aria-expanded="false" aria-label="翻转查看作品《折叠街角》的项目信息">
+            <div class="work__face work__face--front">
+              <div class="work__cover">
+                <img src="assets/work-01-pocket-park.svg" alt="社区口袋公园插画：弯曲木坐凳围合中央多干乔木，两侧是老旧住宅" width="1200" height="900">
+              </div>
+              <div class="work__body">
+                <span class="tag">公共空间</span>
+                <h3>折叠街角 · 社区口袋公园</h3>
+                <p>两栋老住宅之间 380㎡ 的边角地，用一条折线木凳把高差变成座位，碎石铺地留住雨水，中央只种一棵多干乔木成荫。</p>
+              </div>
+            </div>
+            <div class="work__face work__face--back" aria-hidden="true">
+              <span class="tag tag--light">公共空间 / 城市更新</span>
+              <h3>折叠街角</h3>
+              <dl class="work__meta">
+                <div><dt>场地</dt><dd>老旧住区夹角空地</dd></div>
+                <div><dt>面积</dt><dd>380 ㎡</dd></div>
+                <div><dt>年份</dt><dd>2024 秋 · 课程课题</dd></div>
+              </dl>
+              <p class="work__note">策略：一条折线坐凳同时解决高差、边界与坐具三件事，让 12 米的窄面变成能停留的转角。</p>
+              <span class="work__hint">再次点击翻回正面</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 -->
+        <article class="work reveal" style="--d:90ms">
+          <div class="work__inner" role="button" tabindex="0" aria-expanded="false" aria-label="翻转查看作品《砖的第二层》的项目信息">
+            <div class="work__face work__face--front">
+              <div class="work__cover">
+                <img src="assets/work-02-factory-gallery.svg" alt="旧厂房展陈空间插画：红砖墙、钢桁架屋顶与插入其中的白色展墙" width="1200" height="900">
+              </div>
+              <div class="work__body">
+                <span class="tag">展陈设计</span>
+                <h3>砖的第二层 · 旧厂房展陈空间</h3>
+                <p>保留红砖墙与钢桁架，在原有结构里插入轻钢白色展墙，新旧之间留出 1.2 米缝，让砖的温度成为展陈背景而不是布景。</p>
+              </div>
+            </div>
+            <div class="work__face work__face--back" aria-hidden="true">
+              <span class="tag tag--light">展陈 / 工业遗产改造</span>
+              <h3>砖的第二层</h3>
+              <dl class="work__meta">
+                <div><dt>场地</dt><dd>1970 年代砖混厂房</dd></div>
+                <div><dt>面积</dt><dd>860 ㎡</dd></div>
+                <div><dt>年份</dt><dd>2025 春 · 改造课题</dd></div>
+              </dl>
+              <p class="work__note">策略：展墙不落地到底、顶部留缝，光线从缝里穿过，砖墙成为第二层背景而非装饰。</p>
+              <span class="work__hint">再次点击翻回正面</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 -->
+        <article class="work reveal" style="--d:0ms">
+          <div class="work__inner" role="button" tabindex="0" aria-expanded="false" aria-label="翻转查看作品《水位线》的项目信息">
+            <div class="work__face work__face--front">
+              <div class="work__cover">
+                <img src="assets/work-03-waterside.svg" alt="滨水景观小品插画：锈蚀钢环沿木栈道排列，水面与芦苇" width="1200" height="900">
+              </div>
+              <div class="work__body">
+                <span class="tag">景观小品</span>
+                <h3>水位线 · 滨水景观小品</h3>
+                <p>锈蚀钢环沿木栈道起伏排列，同时是坐具、栏杆与水位标尺；丰水期淹到第二环，枯水期全部露出，小品成了一块会读时间的表。</p>
+              </div>
+            </div>
+            <div class="work__face work__face--back" aria-hidden="true">
+              <span class="tag tag--light">景观小品 / 滨水</span>
+              <h3>水位线</h3>
+              <dl class="work__meta">
+                <div><dt>材料</dt><dd>耐候钢 + 防腐木</dd></div>
+                <div><dt>长度</dt><dd>120 米岸线</dd></div>
+                <div><dt>年份</dt><dd>2025 秋 · 景观课题</dd></div>
+              </dl>
+              <p class="work__note">策略：用高差刻度把水位变化做成可读的景观，让「涨落」这件事被人身体记住。</p>
+              <span class="work__hint">再次点击翻回正面</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04 -->
+        <article class="work reveal" style="--d:90ms">
+          <div class="work__inner" role="button" tabindex="0" aria-expanded="false" aria-label="翻转查看作品《共享檐下》的项目信息">
+            <div class="work__face work__face--front">
+              <div class="work__cover">
+                <img src="assets/work-04-courtyard.svg" alt="校园共享庭院插画：折形雨棚覆盖台阶坐凳与树池" width="1200" height="900">
+              </div>
+              <div class="work__body">
+                <span class="tag">公共空间</span>
+                <h3>共享檐下 · 校园共享庭院</h3>
+                <p>一片折形雨棚罩住台阶坐凳与树池，雨天可自习、晴天可聚集；棚的折角正好把午后光切成三条，落在台阶上。</p>
+              </div>
+            </div>
+            <div class="work__face work__face--back" aria-hidden="true">
+              <span class="tag tag--light">公共空间 / 校园更新</span>
+              <h3>共享檐下</h3>
+              <dl class="work__meta">
+                <div><dt>场地</dt><dd>教学楼之间的内院</dd></div>
+                <div><dt>面积</dt><dd>520 ㎡</dd></div>
+                <div><dt>年份</dt><dd>2026 春 · 毕业设计预研</dd></div>
+              </dl>
+              <p class="work__note">策略：棚的折线同时决定排水、遮阳与人的分布，一条线解决三件事。</p>
+              <span class="work__hint">再次点击翻回正面</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 联系方式 ================= -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="eyebrow">联系方式 / CONTACT</p>
+        <h2>有场地，或者有想法，都可以聊</h2>
+        <p class="section__sub">课程作业期间欢迎约一次踏勘，或者只是来看看图纸。</p>
+      </header>
+
+      <div class="contact">
+        <a class="contact__card reveal" href="mailto:wang.ruizhi@example.com" style="--d:0ms">
+          <span class="contact__label">邮箱 EMAIL</span>
+          <strong>wang.ruizhi@example.com</strong>
+          <span class="contact__hint">课程作业占位地址 · 点击写信</span>
+        </a>
+        <div class="contact__card reveal" style="--d:100ms">
+          <span class="contact__label">微信 WECHAT</span>
+          <strong>wang_ruizhi_env</strong>
+          <span class="contact__hint">占位账号 · 加好友请说明来意</span>
+        </div>
+        <div class="contact__card reveal" style="--d:200ms">
+          <span class="contact__label">所在地 BASE</span>
+          <strong>南京 · 中国</strong>
+          <span class="contact__hint">可约周末场地踏勘</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 王仁睿智 · 环境设计</p>
+    <p class="footer-note">课程作业「AI 辅助个人可分享网页设计」· 纯 HTML/CSS/JS，无外部依赖；全部图像为本地程序化生成的 SVG。</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
