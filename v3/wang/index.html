@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="is-loading">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王仁睿智 · 3D 电影感作品集 / WANG RENRUIZHI</title>
+<meta name="description" content="王仁睿智的环境设计作品集 v3：滚动驱动的 3D 走廊、视差叙事、倾斜照片墙。">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307110F'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23C9A227'/%3E%3Ccircle cx='16' cy='16' r='9.5' fill='none' stroke='%234FD1A5' stroke-width='1.6' stroke-opacity='.85'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- 颗粒 + 暗角 + 微尘 -->
+<div class="grain" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<canvas class="dust" id="dust" aria-hidden="true"></canvas>
+
+<!-- ============ 0. LOADER ============ -->
+<div class="loader" id="loader" aria-live="polite">
+  <div class="loader__inner">
+    <p class="loader__kicker">PORTFOLIO 2026 · WANG RENRUIZHI</p>
+    <h1 class="loader__brand" id="loaderBrand">
+      <span>王</span><span>仁</span><span>睿</span><span>智</span>
+    </h1>
+    <div class="loader__meta">
+      <p class="loader__en">ENVIRONMENTAL DESIGN / PUBLIC SPACE · EXHIBITION · LANDSCAPE</p>
+      <p class="loader__count"><span id="loadNum">0</span><i>%</i></p>
+    </div>
+    <div class="loader__bar"><span id="loadBar"></span></div>
+    <button class="loader__skip" id="skipBtn" type="button">SKIP <i>→</i></button>
+  </div>
+</div>
+
+<!-- ============ 顶部进度条 ============ -->
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<!-- ============ 固定 logo ============ -->
+<header class="brand">
+  <a href="#hero" class="brand__link">
+    <span class="brand__cn">王仁睿智</span>
+    <span class="brand__en">WANG RENRUIZHI · STUDIO</span>
+  </a>
+</header>
+
+<!-- ============ 右侧章节圆点 ============ -->
+<nav class="chapters" id="chapters" aria-label="章节导航">
+  <button class="chapter is-active" type="button" data-target="hero" aria-current="true"><i></i><b>01</b><span>INTRO</span></button>
+  <button class="chapter" type="button" data-target="corridor"><i></i><b>02</b><span>CORRIDOR</span></button>
+  <button class="chapter" type="button" data-target="story"><i></i><b>03</b><span>STORY</span></button>
+  <button class="chapter" type="button" data-target="gallery"><i></i><b>04</b><span>GALLERY</span></button>
+  <button class="chapter" type="button" data-target="contact"><i></i><b>05</b><span>CONTACT</span></button>
+</nav>
+
+<!-- ============ 光标小猫 ============ -->
+<div class="cat" id="cat" aria-hidden="true">
+  <div class="cat__body"><svg viewBox="0 0 120 120" width="46" height="46" role="presentation">
+    <g fill="#0B0C0F" stroke="#F3EFE6" stroke-opacity="0.42" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M36 30 L40 6 L56 22 Z"/>
+      <path d="M84 30 L80 6 L64 22 Z"/>
+      <path d="M60 20 C 78 20 90 32 90 46 C 90 60 78 70 60 70 C 42 70 30 60 30 46 C 30 32 42 20 60 20 Z"/>
+      <path d="M42 62 C 34 74 30 90 30 104 L 90 104 C 90 90 86 74 78 62 Z"/>
+      <path d="M88 98 C 104 96 112 86 110 72 C 109 65 103 62 99 65 C 95 68 96 74 99 78 C 101 82 98 88 88 90 Z"/>
+      <path d="M44 100 h 13 v 8 h -13 z"/>
+      <path d="M63 100 h 13 v 8 h -13 z"/>
+    </g>
+    <g fill="#D9A441" opacity="0.9">
+      <ellipse cx="50" cy="44" rx="3.2" ry="4.4"/>
+      <ellipse cx="70" cy="44" rx="3.2" ry="4.4"/>
+    </g>
+  </svg></div>
+</div>
+
+<main>
+  <!-- ================= 1. HERO ================= -->
+  <section class="hero" id="hero">
+    <div class="hero__carousel" id="heroCarousel" aria-hidden="true">
+      <div class="hero__layer is-active" style="background-image:url('assets/hero-01.jpg')"></div>
+      <div class="hero__layer" style="background-image:url('assets/hero-02.jpg')"></div>
+      <div class="hero__layer" style="background-image:url('assets/hero-03.jpg')"></div>
+      <div class="hero__grade"></div>
+    </div>
+    <div class="hero__veil"></div>
+    <div class="hero__edges" aria-hidden="true"></div>
+
+    <p class="hero__side" aria-hidden="true">SCROLL TO ENTER — 01/06</p>
+
+    <div class="hero__inner">
+      <div class="hero__topline">
+        <span class="hero__rule hero__rule--gold" aria-hidden="true"></span>
+        <span class="hero__kicker">2024 — 2026 · SELECTED WORKS</span>
+        <span class="hero__est">EST. 2022 / NANJING</span>
+      </div>
+
+      <div class="hero__title-block" id="titleBlock">
+        <span class="hero__ghost" aria-hidden="true">王仁睿智</span>
+        <h1 class="hero__name" aria-label="王仁睿智"><span class="ch">王</span><span class="ch">仁</span><span class="ch">睿</span><span class="ch">智</span></h1>
+        <span class="hero__rule hero__rule--wide" aria-hidden="true"></span>
+      </div>
+
+      <p class="hero__en">WANG RENRUIZHI · ENVIRONMENTAL DESIGN</p>
+      <p class="hero__quote">把城市里被忽略的缝，做成有人愿意停下来坐一会儿的地方。</p>
+      <div class="hero__cta">
+        <button class="mag" id="magBtn" type="button" data-mag>
+          <span class="mag__inner">进入走廊 <i>→</i></span>
+        </button>
+        <a class="link-ghost" href="#contact">联系我</a>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true"><span class="scroll-cue__line"></span>SCROLL</div>
+  </section>
+
+  <!-- ================= 2. Z-CORRIDOR ================= -->
+  <section class="corridor" id="corridor" aria-label="Z 轴作品走廊">
+    <div class="corridor__sticky">
+      <div class="scene3d" id="scene3d">
+        <article class="card3d" data-i="0" data-title="折叠街角" data-en="POCKET CORNER" data-cat="公共空间" data-year="2024"
+          data-desc="380㎡ 的住区边角，用一条折线木凳把一米高差变成座位，碎石铺地留住雨水。">
+          <img src="assets/work-01.jpg" alt="折叠街角：住宅之间的折线坐凳与庭院" loading="lazy">
+          <span class="card3d__no">01</span>
+        </article>
+        <article class="card3d" data-i="1" data-title="砖的第二层" data-en="SECOND SKIN" data-cat="展陈设计" data-year="2025"
+          data-desc="旧砖厂房里插入不落地的白色展墙，光从 1.2 米的缝里穿过，砖成为背景而不是布景。">
+          <img src="assets/work-02.jpg" alt="砖的第二层：旧厂房中的白色展墙" loading="lazy">
+          <span class="card3d__no">02</span>
+        </article>
+        <article class="card3d" data-i="2" data-title="水位线" data-en="WATERLINE" data-cat="景观小品" data-year="2025"
+          data-desc="耐候钢环沿木栈道起伏，同时是坐具、栏杆与水位尺；丰水淹到第二环，枯水全部露出。">
+          <img src="assets/work-03.jpg" alt="水位线：滨水栈道与钢构小品" loading="lazy">
+          <span class="card3d__no">03</span>
+        </article>
+        <article class="card3d" data-i="3" data-title="玻璃之后" data-en="BEHIND THE GLASS" data-cat="城市观察" data-year="2024"
+          data-desc="记录高层办公界面与街道之间，那层看得见却无法穿越的透明。">
+          <img src="assets/work-04.jpg" alt="玻璃之后：玻璃幕墙与室内光" loading="lazy">
+          <span class="card3d__no">04</span>
+        </article>
+        <article class="card3d" data-i="4" data-title="上城仰望" data-en="LOOKING UP" data-cat="城市摄影" data-year="2023"
+          data-desc="一次关于垂直密度的取景练习：把街道压缩成天空的边框。">
+          <img src="assets/work-05.jpg" alt="上城仰望：仰视的高层建筑" loading="lazy">
+          <span class="card3d__no">05</span>
+        </article>
+        <article class="card3d" data-i="5" data-title="折光" data-en="REFRACTION" data-cat="装置" data-year="2026"
+          data-desc="用一组曲面构件，把天光折成一条可以被阅读的曲线。">
+          <img src="assets/work-06.jpg" alt="折光：林间光线与曲面构件" loading="lazy">
+          <span class="card3d__no">06</span>
+        </article>
+      </div>
+
+      <aside class="hud" id="hud">
+        <p class="hud__row">
+          <span class="hud__kicker">PROJECT <b id="hudIdx">01</b>/06</span>
+          <span class="hud__sep">·</span>
+          <span class="hud__title" id="hudTitle">折叠街角</span>
+          <span class="hud__en" id="hudEn">POCKET CORNER</span>
+          <span class="hud__sep">·</span>
+          <span class="hud__cat" id="hudCat">公共空间 · 2024</span>
+        </p>
+        <p class="hud__desc" id="hudDesc">380㎡ 的住区边角，用一条折线木凳把一米高差变成座位，碎石铺地留住雨水。</p>
+      </aside>
+
+      <div class="corridor__rail" aria-hidden="true"><span id="railFill"></span></div>
+    </div>
+  </section>
+
+  <!-- ================= 3. PARALLAX STORY ================= -->
+  <section class="story" id="story">
+    <div class="story__sticky">
+      <div class="story__layers" aria-hidden="true">
+        <figure class="layer layer--back"><img src="assets/hero-02.jpg" alt=""></figure>
+        <figure class="layer layer--mid"><img src="assets/story-01.jpg" alt=""></figure>
+        <figure class="layer layer--front"><img src="assets/hero-03.jpg" alt=""></figure>
+      </div>
+      <div class="story__scrim"></div>
+
+      <div class="story__text">
+        <p class="line" id="line01"><span>空间不是被看见的，</span></p>
+        <p class="line" id="line02"><span>是被用旧的。</span></p>
+        <p class="story__para" id="line03"><span>从一次踏勘开始：先看风怎么走、人怎么停、材料会怎么旧，再回到图纸与 1:50 模型。</span></p>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track" id="marqueeTrack">
+          <span>SITE VISIT</span><b>·</b><span>1:50 MODEL</span><b>·</b><span>DAYLIGHT</span><b>·</b>
+          <span>MATERIAL SAMPLE</span><b>·</b><span>SECTION</span><b>·</b><span>PUBLIC SPACE</span><b>·</b>
+          <span>SITE VISIT</span><b>·</b><span>1:50 MODEL</span><b>·</b><span>DAYLIGHT</span><b>·</b>
+          <span>MATERIAL SAMPLE</span><b>·</b><span>SECTION</span><b>·</b><span>PUBLIC SPACE</span><b>·</b>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. TILT GALLERY ================= -->
+  <section class="gallery" id="gallery">
+    <header class="sec-head">
+      <p class="sec-kicker">CHAPTER 04 / GALLERY</p>
+      <h2 class="sec-title">倾斜着，看一遍</h2>
+      <p class="sec-sub">移动鼠标让每张照片轻微倾动；点击打开灯箱，← → 切换，Esc 退出。</p>
+    </header>
+
+    <div class="tilt-grid" id="tiltGrid">
+      <figure class="tilt" tabindex="0" role="button" data-img="assets/work-01.jpg" data-title="折叠街角" data-en="POCKET CORNER" data-year="2024" data-desc="380㎡ 住区边角：折线木凳、碎石铺地与一棵多干乔木。">
+        <div class="tilt__inner"><img src="assets/work-01.jpg" alt="折叠街角" loading="lazy"></div>
+        <figcaption><b>折叠街角</b><i>POCKET CORNER · 2024</i></figcaption>
+      </figure>
+      <figure class="tilt" tabindex="0" role="button" data-img="assets/work-02.jpg" data-title="砖的第二层" data-en="SECOND SKIN" data-year="2025" data-desc="旧砖厂房里插入不落地的展墙，光从 1.2m 的缝里穿过。">
+        <div class="tilt__inner"><img src="assets/work-02.jpg" alt="砖的第二层" loading="lazy"></div>
+        <figcaption><b>砖的第二层</b><i>SECOND SKIN · 2025</i></figcaption>
+      </figure>
+      <figure class="tilt" tabindex="0" role="button" data-img="assets/work-03.jpg" data-title="水位线" data-en="WATERLINE" data-year="2025" data-desc="耐候钢环兼坐具、栏杆与水位尺，丰枯两季都能读。">
+        <div class="tilt__inner"><img src="assets/work-03.jpg" alt="水位线" loading="lazy"></div>
+        <figcaption><b>水位线</b><i>WATERLINE · 2025</i></figcaption>
+      </figure>
+      <figure class="tilt" tabindex="0" role="button" data-img="assets/work-04.jpg" data-title="玻璃之后" data-en="BEHIND THE GLASS" data-year="2024" data-desc="高层界面与街道之间，那层看得见却无法穿越的透明。">
+        <div class="tilt__inner"><img src="assets/work-04.jpg" alt="玻璃之后" loading="lazy"></div>
+        <figcaption><b>玻璃之后</b><i>BEHIND THE GLASS · 2024</i></figcaption>
+      </figure>
+      <figure class="tilt" tabindex="0" role="button" data-img="assets/work-05.jpg" data-title="上城仰望" data-en="LOOKING UP" data-year="2023" data-desc="把街道压缩成天空的边框：一次垂直密度的取景练习。">
+        <div class="tilt__inner"><img src="assets/work-05.jpg" alt="上城仰望" loading="lazy"></div>
+        <figcaption><b>上城仰望</b><i>LOOKING UP · 2023</i></figcaption>
+      </figure>
+      <figure class="tilt" tabindex="0" role="button" data-img="assets/work-06.jpg" data-title="折光" data-en="REFRACTION" data-year="2026" data-desc="曲面构件把天光折成一条可以被阅读的曲线。">
+        <div class="tilt__inner"><img src="assets/work-06.jpg" alt="折光" loading="lazy"></div>
+        <figcaption><b>折光</b><i>REFRACTION · 2026</i></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ================= 5. CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="contact__grid">
+      <div class="contact__left glass">
+        <p class="sec-kicker">CHAPTER 05 / CONTACT</p>
+        <h2 class="contact__title">Let's<br>talk.</h2>
+        <p class="contact__cn">聊聊场地，或者只是看看图纸</p>
+        <a class="contact__mail" href="mailto:renruizhiwang@gmail.com">renruizhiwang@gmail.com</a>
+        <div class="socials">
+          <button class="social social--copy" id="wechatCard" type="button" data-copy="Nishikigi200822">
+            <p class="social__k">WECHAT · 点击复制</p>
+            <p class="social__v">Nishikigi200822</p>
+            <p class="social__n">备注：作品集</p>
+          </button>
+          <div class="social">
+            <p class="social__k">NOTE ARCHIVE</p>
+            <p class="social__v">@仁睿智 · 手账</p>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact__form glass" id="contactForm" novalidate>
+        <p class="form__kicker">SAY HI</p>
+        <label class="field"><span>Name / 姓名</span>
+          <input id="fName" type="text" autocomplete="name" placeholder="怎么称呼你">
+          <em class="field__err" data-err="fName"></em>
+        </label>
+        <label class="field"><span>Email / 邮箱</span>
+          <input id="fEmail" type="text" autocomplete="email" placeholder="you@example.com">
+          <em class="field__err" data-err="fEmail"></em>
+        </label>
+        <label class="field"><span>Message / 想说的话</span>
+          <textarea id="fMsg" rows="3" placeholder="场地、想法，或者只是想认识一下"></textarea>
+          <em class="field__err" data-err="fMsg"></em>
+        </label>
+        <button class="mag mag--full" type="submit" data-mag><span class="mag__inner">Submit · 发送</span></button>
+        <p class="form__foot">演示表单：只做前端校验，不发送任何网络请求。</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <p>© 2026 王仁睿智 · WANG RENRUIZHI STUDIO</p>
+  <p>课程作业「AI 辅助个人可分享网页设计」· 纯 HTML / CSS / JS · 零外部依赖</p>
+</footer>
+
+<!-- ============ 灯箱 ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="作品大图" aria-hidden="true">
+  <div class="lightbox__backdrop" data-close></div>
+  <div class="lightbox__panel">
+    <button class="lb-close" id="lbClose" type="button" aria-label="关闭灯箱">✕</button>
+    <div class="lightbox__stage">
+      <img id="lbImage" src="assets/work-01.jpg" alt="">
+      <button class="lb-arrow lb-arrow--prev" id="lbPrev" type="button" aria-label="上一张">‹</button>
+      <button class="lb-arrow lb-arrow--next" id="lbNext" type="button" aria-label="下一张">›</button>
+    </div>
+    <div class="lightbox__info">
+      <p class="lb-index"><span id="lbIdx">01</span> / <span id="lbTotal">06</span></p>
+      <h3 id="lbTitle">折叠街角</h3>
+      <p class="lb-en" id="lbEn">POCKET CORNER</p>
+      <p class="lb-desc" id="lbDesc"></p>
+      <p class="lb-year" id="lbYear">2024</p>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
