@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>韩广豫 HAN GUANGYU · 城市夜景照明与光环境设计</title>
+<meta name="description" content="韩广豫（HAN GUANGYU）个人主页：城市夜景照明、光环境设计与装置艺术。四个夜光作品、测光日志与联系方式。">
+<meta name="author" content="韩广豫 / HAN GUANGYU">
+<meta name="theme-color" content="#080A16">
+<meta property="og:title" content="韩广豫 HAN GUANGYU · 夜景照明与光环境设计">
+<meta property="og:description" content="夜色，是城市的第二层皮肤。四个夜光装置与测光日志。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23080A16'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%236C7BFF'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23B14CFF' stroke-opacity='.55' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-loading">
+
+<a class="skip" href="#scene-works">跳到作品</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+
+<header class="chrome">
+  <a class="chrome__mark" href="#scene-hero" aria-label="回到开场场景">
+    <span class="chrome__dot" aria-hidden="true"></span>HAN<span class="chrome__slash">/</span>LIGHT&nbsp;STUDIO
+  </a>
+  <div class="chrome__right">
+    <span class="chrome__scene mono" data-scene-label>SCENE 01 / NIGHT</span>
+    <nav class="dots" aria-label="场景导航">
+      <a class="dots__item is-active" href="#scene-hero" aria-label="场景 01 开场" data-scene="0"><span></span></a>
+      <a class="dots__item" href="#scene-field" aria-label="场景 02 光场" data-scene="1"><span></span></a>
+      <a class="dots__item" href="#scene-works" aria-label="场景 03 项目作品" data-scene="2"><span></span></a>
+      <a class="dots__item" href="#scene-contact" aria-label="场景 04 联系" data-scene="3"><span></span></a>
+    </nav>
+    <button class="chrome__toggle mono" id="motionToggle" type="button" aria-pressed="true">动效 ON</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ═══════════ SCENE 01 · 开场 ═══════════ -->
+  <section class="scene scene--hero" id="scene-hero" aria-label="开场：深夜城市天际线">
+    <div class="hero__slides" aria-hidden="true">
+      <figure class="hero__slide is-active">
+        <picture>
+          <source media="(max-width:680px)" srcset="assets/hero-03-avenue.jpg">
+          <img src="assets/hero-01-skyline.jpg" alt="" decoding="async">
+        </picture>
+      </figure>
+      <figure class="hero__slide">
+        <picture>
+          <source media="(max-width:680px)" srcset="assets/hero-01-skyline.jpg">
+          <img src="assets/hero-02-harbour.jpg" alt="" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+      <figure class="hero__slide">
+        <picture>
+          <source media="(max-width:680px)" srcset="assets/work-01-lightbox.jpg">
+          <img src="assets/hero-03-avenue.jpg" alt="" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+      <figure class="hero__slide">
+        <picture>
+          <source media="(max-width:680px)" srcset="assets/work-03-starmap.jpg">
+          <img src="assets/hero-04-neon-street.jpg" alt="" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+    </div>
+    <div class="hero__scrim" aria-hidden="true"></div>
+    <div class="hero__bloom" aria-hidden="true"></div>
+
+    <div class="hero__inner">
+      <p class="eyebrow hero__eyebrow"><span class="eyebrow__num">01</span>NIGHT LIGHTING / 夜光</p>
+
+      <div class="hero__copy">
+        <h1 class="hero__title">
+          <span class="hero__line">夜色，是城市的</span>
+          <span class="hero__line hero__line--accent">第二层皮肤。</span>
+        </h1>
+        <p class="hero__lede">韩广豫 / HAN GUANGYU — 城市夜景照明、光环境设计与装置艺术。我把光当材料，做一件件能被晚归的人记住的装置。</p>
+        <a class="cue" href="#scene-field">
+          <span class="cue__pill">向下滚动进入</span>
+          <span class="cue__mono mono">SCROLL DOWN</span>
+        </a>
+      </div>
+
+      <aside class="glass panel hero__panel" aria-label="个人资料">
+        <p class="label">PROFILE / 资料</p>
+        <p class="panel__name">韩广豫<span class="panel__latin">HAN GUANGYU</span></p>
+        <p class="panel__note">用亮度、色温与阴影，写城市的下半场。</p>
+        <dl class="meta">
+          <div class="meta__row"><dt>城市</dt><dd>上海 · 杭州</dd></div>
+          <div class="meta__row"><dt>领域</dt><dd>夜景照明 / 光环境</dd></div>
+          <div class="meta__row"><dt>坐标</dt><dd>31.23°N 121.47°E</dd></div>
+          <div class="meta__row"><dt>状态</dt><dd>开放 2026 春季合作</dd></div>
+        </dl>
+        <div class="panel__foot">
+          <a class="panel__mail" href="mailto:2491053751@qq.com">2491053751@qq.com</a>
+          <span class="panel__wx mono">WECHAT · han_light_lab</span>
+        </div>
+      </aside>
+
+      <div class="hero__base">
+        <p class="mono hero__transition">轮播 <span data-slide-count>01</span> / 04 · 深夜城市天际线</p>
+        <div class="hero__ctrl" role="group" aria-label="背景轮播控制">
+          <button class="ctrl" type="button" data-slide="prev" aria-label="上一帧天际线">‹</button>
+          <button class="ctrl" type="button" data-slide="next" aria-label="下一帧天际线">›</button>
+          <span class="hero__counter mono"><b data-slide-index>01</b> / 04</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SCENE 02 · 光场 ═══════════ -->
+  <section class="scene scene--field" id="scene-field" aria-label="光场：测光与取样">
+    <div class="field__bg" aria-hidden="true">
+      <img src="assets/gallery-neon-crossing.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1246">
+    </div>
+    <div class="field__scrim" aria-hidden="true"></div>
+
+    <div class="field__inner">
+      <div class="field__copy">
+        <p class="eyebrow reveal"><span class="eyebrow__num">02</span>LIGHT FIELD / 光场</p>
+        <h2 class="display reveal">
+          <span class="display__zh">光场</span>
+          <span class="display__latin">LIGHT FIELD</span>
+        </h2>
+        <p class="lede reveal">我先在城市里取样：街角、桥下、天台、打烊后的橱窗。一次测光，往往就是一件作品的初稿。</p>
+        <ul class="log mono reveal">
+          <li><span class="log__time">01:40</span><span class="log__txt">霓虹路口 · 6800K · 32 lx</span></li>
+          <li><span class="log__time">22:15</span><span class="log__txt">街角灯箱 · 3000K · 42 lx</span></li>
+          <li><span class="log__time">04:00</span><span class="log__txt">街市灯箱 · 2700K · 8 lx</span></li>
+        </ul>
+      </div>
+
+      <div class="field__cards" aria-label="取样照片">
+        <figure class="float float--a" data-depth="0.10">
+          <img src="assets/gallery-neon-crossing.jpg" alt="夜间青紫色调的霓虹路口，行人剪影" loading="lazy" decoding="async" width="1920" height="1246">
+          <figcaption class="mono">霓虹路口 · 01:40</figcaption>
+        </figure>
+        <figure class="float float--b" data-depth="0.24">
+          <img src="assets/work-01-lightbox.jpg" alt="夜间街角的路面反光与霓虹灯箱" loading="lazy" decoding="async" width="1920" height="1280">
+          <figcaption class="mono">街角灯箱 · 22:15</figcaption>
+        </figure>
+        <figure class="float float--c" data-depth="0.17">
+          <img src="assets/hero-04-neon-street.jpg" alt="夜晚商业街的高密度霓虹招牌" loading="lazy" decoding="async" width="1920" height="1281">
+          <figcaption class="mono">商业街 · 20:08</figcaption>
+        </figure>
+        <figure class="float float--d" data-depth="0.30">
+          <img src="assets/work-04-window-24h.jpg" alt="夜间街市里成排的暖色灯箱" loading="lazy" decoding="async" width="1920" height="2560">
+          <figcaption class="mono">街市 · 04:00</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SCENE 03 · 项目作品 ═══════════ -->
+  <section class="scene scene--works" id="scene-works" aria-label="项目作品">
+    <div class="works__bg" aria-hidden="true">
+      <img src="assets/hero-02-harbour.jpg" alt="" loading="lazy" decoding="async" width="1920" height="905">
+    </div>
+    <div class="works__scrim" aria-hidden="true"></div>
+
+    <div class="works__inner">
+      <div class="works__copy">
+        <p class="eyebrow reveal"><span class="eyebrow__num">03</span>PROJECTS / 项目作品</p>
+        <h2 class="display reveal">
+          <span class="display__zh">项目作品</span>
+          <span class="display__latin">SELECTED LIGHTS</span>
+        </h2>
+        <p class="lede reveal">四件与夜色有关的装置。每一件都从一个具体的路口、桥洞或天台开始，最后变成一段可以被走进去的亮度。</p>
+        <p class="hint reveal mono">点击卡片查看作品详情 / CLICK A CARD</p>
+      </div>
+
+      <div class="works__grid">
+        <button class="card reveal" type="button" data-work="0">
+          <span class="card__media"><img src="assets/work-01-lightbox.jpg" alt="街角光盒：夜间街角的霓虹灯箱与路面反光" loading="lazy" decoding="async" width="1920" height="1280"></span>
+          <span class="card__body">
+            <span class="card__head"><span class="card__idx mono">01</span><span class="card__title">街角光盒</span><span class="card__arrow" aria-hidden="true">↗</span></span>
+            <span class="card__desc">收集街角杂光，再以 0.4 Hz 的节奏吐回路口的乳白盒子。</span>
+            <span class="card__tags"><span>装置</span><span>街角</span><span>2024</span></span>
+          </span>
+        </button>
+
+        <button class="card reveal" type="button" data-work="1">
+          <span class="card__media"><img src="assets/work-02-underbridge.jpg" alt="桥下声光：演出灯光下的观众剪影" loading="lazy" decoding="async" width="1920" height="1280"></span>
+          <span class="card__body">
+            <span class="card__head"><span class="card__idx mono">02</span><span class="card__title">桥下声光</span><span class="card__arrow" aria-hidden="true">↗</span></span>
+            <span class="card__desc">把高架下的车流声压成频谱，让声音推动一条 18 m 的紫色灯带。</span>
+            <span class="card__tags"><span>声光</span><span>公共空间</span><span>2025</span></span>
+          </span>
+        </button>
+
+        <button class="card reveal" type="button" data-work="2">
+          <span class="card__media"><img src="assets/work-03-starmap.jpg" alt="屋顶星图：银河横过雪山夜空" loading="lazy" decoding="async" width="1920" height="1281"></span>
+          <span class="card__body">
+            <span class="card__head"><span class="card__idx mono">03</span><span class="card__title">屋顶星图</span><span class="card__arrow" aria-hidden="true">↗</span></span>
+            <span class="card__desc">24 盏低色温灯，按当晚真实星等逐一点亮，再逐一点灭。</span>
+            <span class="card__tags"><span>光装置</span><span>天台</span><span>2023</span></span>
+          </span>
+        </button>
+
+        <button class="card reveal" type="button" data-work="3">
+          <span class="card__media"><img src="assets/work-04-window-24h.jpg" alt="24 小时橱窗：夜间成排的暖色灯箱" loading="lazy" decoding="async" width="1920" height="2560"></span>
+          <span class="card__body">
+            <span class="card__head"><span class="card__idx mono">04</span><span class="card__title">24 小时橱窗</span><span class="card__arrow" aria-hidden="true">↗</span></span>
+            <span class="card__desc">一块从不熄灭的橱窗，亮度随整条街的营业额曲线轻微起伏。</span>
+            <span class="card__tags"><span>立面</span><span>商业</span><span>2024</span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SCENE 04 · 联系 ═══════════ -->
+  <section class="scene scene--contact" id="scene-contact" aria-label="联系方式">
+    <div class="contact__bg" aria-hidden="true">
+      <img src="assets/hero-03-avenue.jpg" alt="" loading="lazy" decoding="async" width="1920" height="2402">
+    </div>
+    <div class="contact__scrim" aria-hidden="true"></div>
+
+    <div class="contact__inner">
+      <div class="contact__copy">
+        <p class="eyebrow reveal"><span class="eyebrow__num">04</span>CONTACT / 联系</p>
+        <h2 class="contact__title reveal">
+          <span class="contact__latin">Contact</span>
+          <span class="contact__zh">/ 联系我</span>
+        </h2>
+        <p class="lede reveal">如果你是建筑、商业空间或艺术节的主办方，想把一段夜色调成某种亮度，可以直接写信给我。通常 48 小时内回。</p>
+
+        <div class="contact__cards">
+          <a class="glass panel panel--mail reveal" href="mailto:2491053751@qq.com">
+            <span class="label">EMAIL / 邮箱</span>
+            <span class="panel__big">2491053751@qq.com</span>
+            <span class="panel__sub">项目 / 合作洽询</span>
+          </a>
+
+          <div class="glass panel panel--wx reveal">
+            <span class="label">WECHAT / 微信</span>
+            <span class="panel__big panel__big--sm">han_light_lab</span>
+            <span class="panel__sub">添加请备注「照明」</span>
+            <button class="copy mono" type="button" data-copy="han_light_lab">复制微信号</button>
+          </div>
+
+          <div class="glass panel panel--meta reveal">
+            <span class="label">BASE / 常驻</span>
+            <span class="panel__big panel__big--sm">上海 · 杭州</span>
+            <span class="panel__sub">可出差 · 夜景勘察提前 2 周</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="glass panel contact__form" id="contactForm" novalidate>
+        <p class="label">MESSAGE / 留言</p>
+        <p class="form__title">说说你的场地</p>
+
+        <label class="field" for="f-name">
+          <span class="field__label">姓名 / NAME</span>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="怎么称呼你" required>
+        </label>
+
+        <label class="field" for="f-mail">
+          <span class="field__label">邮箱 / EMAIL</span>
+          <input id="f-mail" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+        </label>
+
+        <label class="field" for="f-msg">
+          <span class="field__label">内容 / MESSAGE</span>
+          <textarea id="f-msg" name="message" rows="4" placeholder="场地位置、面积、希望的时间段…" required></textarea>
+        </label>
+
+        <div class="form__foot">
+          <button class="submit" type="submit">Submit / 提交</button>
+          <p class="form__status mono" id="formStatus" role="status" aria-live="polite"></p>
+        </div>
+        <p class="form__hint mono">本地演示表单 · 不发起任何网络请求</p>
+      </form>
+    </div>
+
+    <footer class="foot">
+      <p class="mono">© 2026 HAN GUANGYU · 夜光工作室</p>
+      <p class="mono">纯静态构建 · 可离线打开 · 图片来源见 README</p>
+      <p class="mono"><a href="mailto:2491053751@qq.com">2491053751@qq.com</a></p>
+    </footer>
+  </section>
+
+</main>
+
+<!-- 作品详情的灯箱 -->
+<div class="modal" id="workModal" hidden>
+  <div class="modal__scrim" data-close></div>
+  <div class="modal__panel glass" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+    <button class="modal__close" type="button" data-close aria-label="关闭详情">✕</button>
+    <button class="modal__nav modal__nav--prev" type="button" data-prev aria-label="上一件作品">‹</button>
+    <button class="modal__nav modal__nav--next" type="button" data-next aria-label="下一件作品">›</button>
+
+    <figure class="modal__figure">
+      <img id="modalImg" src="assets/work-01-lightbox.jpg" alt="" width="1920" height="1280">
+    </figure>
+
+    <div class="modal__body">
+      <p class="label" id="modalKicker">WORK 01 / 2024</p>
+      <h3 class="modal__title" id="modalTitle">街角光盒</h3>
+      <p class="modal__desc" id="modalDesc"></p>
+      <dl class="meta meta--modal" id="modalMeta"></dl>
+    </div>
+    <p class="modal__counter mono"><span id="modalIndex">1</span> / 4</p>
+  </div>
+</div>
+
+<!-- 光标跟随黑猫（霓虹描边 · 纯装饰，pointer-events:none） -->
+<div class="cat" id="cat" aria-hidden="true" data-cat>
+  <span class="cat__art">
+    <svg viewBox="0 0 64 64" focusable="false" aria-hidden="true">
+      <defs>
+        <linearGradient id="catNeon" x1="10" y1="8" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#6C7BFF"/>
+          <stop offset=".52" stop-color="#8E63FF"/>
+          <stop offset="1" stop-color="#B14CFF"/>
+        </linearGradient>
+      </defs>
+      <path class="cat__tail" d="M42.6 56.4c8.4-.5 12.8-4.6 12.8-10.2 0-3.6-2-6.3-5.1-7.1"/>
+      <path class="cat__body" d="M31.8 29.4c-7 0-11.8 4.8-11.8 11 0 3.6 1.7 6.8 4.4 8.9-1.4 1.9-2.3 4.5-2.5 7.2h19.8c-.2-2.7-1.1-5.3-2.5-7.2 2.7-2.1 4.4-5.3 4.4-8.9 0-6.2-4.8-11-11.8-11z"/>
+      <path class="cat__body" d="M31.8 30.4c-4.9 0-8.8-3.7-8.8-8.4 0-1.3.3-2.5.9-3.6L20.4 11l8 3.5c1.1-.3 2.2-.4 3.4-.4s2.3.1 3.4.4l8-3.5-3.5 7.4c.6 1.1.9 2.3.9 3.6 0 4.7-3.9 8.4-8.8 8.4z"/>
+      <circle class="cat__eye" cx="28.3" cy="21.4" r="1.45"/>
+      <circle class="cat__eye" cx="35.3" cy="21.4" r="1.45"/>
+    </svg>
+  </span>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
