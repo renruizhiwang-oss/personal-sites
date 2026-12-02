@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宋世绚 · SONG SHIXUAN — 室内软装 / 材料与色彩实验 / 可持续设计</title>
+<meta name="description" content="宋世绚（SONG SHIXUAN），环境设计专业，方向：室内软装、材料与色彩实验、可持续设计。电影感作品集 v2。">
+<meta name="author" content="宋世绚">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23120B0A'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23FF7A47'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- 光标跟随小猫 -->
+<div class="cat" id="cat" aria-hidden="true">
+  <svg viewBox="0 0 72 64" width="72" height="64">
+    <g class="cat__body">
+      <path class="cat__tail" d="M18 44C10 44 6 38 7 30" fill="none" stroke="#B4482A" stroke-width="5.5" stroke-linecap="round"/>
+      <ellipse cx="34" cy="41" rx="18" ry="13" fill="#FF7A47"/>
+      <ellipse cx="34" cy="44" rx="12" ry="8" fill="#FFA07A" opacity=".55"/>
+      <path d="M43 22l2-10 8 7z" fill="#FF7A47"/>
+      <path d="M52 22l7-8 2 11z" fill="#FF7A47"/>
+      <path d="M45 20l1-5 4 4z" fill="#7A2E24" opacity=".6"/>
+      <path d="M54 20l4-4 1 5z" fill="#7A2E24" opacity=".6"/>
+      <circle cx="48" cy="29" r="11.5" fill="#FF8B5C"/>
+      <g class="cat__eyes">
+        <ellipse cx="44" cy="28" rx="1.9" ry="2.6" fill="#2A1512"/>
+        <ellipse cx="52.5" cy="28" rx="1.9" ry="2.6" fill="#2A1512"/>
+        <circle cx="44.6" cy="27" r=".6" fill="#FFF1E9"/>
+        <circle cx="53.1" cy="27" r=".6" fill="#FFF1E9"/>
+      </g>
+      <path d="M47 32.5l1.6 1.4 1.6-1.4" fill="none" stroke="#7A2E24" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M49 34.6c.6 1 2 1.1 2.6.2" fill="none" stroke="#7A2E24" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+  </svg>
+</div>
+
+<header class="bar">
+  <a class="bar__mark" href="#scene-hero">
+    <b>宋世绚</b>
+    <span class="mono">SONG SHIXUAN · 环境设计</span>
+  </a>
+  <nav class="bar__nav" aria-label="主导航">
+    <a href="#scene-glass"><span class="mono">02</span>玻璃场景</a>
+    <a href="#scene-works"><span class="mono">03</span>项目</a>
+    <a href="#scene-collage"><span class="mono">04</span>拼贴</a>
+    <a href="#scene-contact"><span class="mono">05</span>联系</a>
+  </nav>
+  <span class="mono bar__meta">NANJING · 2026</span>
+</header>
+
+<!-- 场景点导航 -->
+<nav class="scenes" id="scenes" aria-label="场景导航">
+  <a class="scene" href="#scene-hero" data-dot="scene-hero"><i></i><span class="mono">开场</span></a>
+  <a class="scene" href="#scene-glass" data-dot="scene-glass"><i></i><span class="mono">玻璃</span></a>
+  <a class="scene" href="#scene-works" data-dot="scene-works"><i></i><span class="mono">项目</span></a>
+  <a class="scene" href="#scene-collage" data-dot="scene-collage"><i></i><span class="mono">拼贴</span></a>
+  <a class="scene" href="#scene-contact" data-dot="scene-contact"><i></i><span class="mono">联系</span></a>
+</nav>
+
+<main id="top">
+
+  <!-- ===================== 01 开场 · 背景轮播 ===================== -->
+  <section class="hero" id="scene-hero">
+    <div class="hero__slides" id="heroSlides" aria-hidden="true">
+      <div class="slide is-on" data-slide="0">
+        <img src="assets/01-hero-amber-living.jpg" alt="" width="1600" height="1600">
+      </div>
+      <div class="slide" data-slide="1">
+        <img src="assets/02-hero-wood-room.jpg" alt="" width="1600" height="844">
+      </div>
+      <div class="slide" data-slide="2">
+        <img src="assets/03-hero-orange-sofa.jpg" alt="" width="1600" height="1600">
+      </div>
+    </div>
+    <div class="hero__veil" aria-hidden="true"></div>
+
+    <div class="hero__inner">
+      <p class="mono kicker">SCENE 01 — 开场 / OPENING</p>
+      <h1 class="hero__title">宋世绚</h1>
+      <p class="hero__latin">SONG SHIXUAN</p>
+
+      <div class="hero__row">
+        <p class="hero__lede">我把光、材料与触感放进空间里，<br>让一个房间先学会呼吸。</p>
+        <ul class="hero__facts">
+          <li><span class="mono">方向</span>室内软装 / 材料与色彩实验 / 可持续设计</li>
+          <li><span class="mono">坐标</span>南京 · 中国</li>
+          <li><span class="mono">状态</span>开放实习与合作</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="hero__controls">
+      <div class="hero__dots" id="heroDots" role="tablist" aria-label="开场背景轮播">
+        <button class="hdot is-on" type="button" role="tab" aria-selected="true" aria-label="第 1 张背景"><i></i></button>
+        <button class="hdot" type="button" role="tab" aria-selected="false" aria-label="第 2 张背景"><i></i></button>
+        <button class="hdot" type="button" role="tab" aria-selected="false" aria-label="第 3 张背景"><i></i></button>
+      </div>
+      <span class="mono hero__count"><b id="heroIndex">01</b> / 03</span>
+    </div>
+
+    <a class="hero__scroll" href="#scene-glass"><span class="mono">SCROLL</span><i aria-hidden="true"></i></a>
+  </section>
+
+  <!-- ===================== 02 玻璃场景 ===================== -->
+  <section class="glass" id="scene-glass">
+    <div class="glass__bg" aria-hidden="true">
+      <img src="assets/08-bedroom-lamp.jpg" alt="" width="1600" height="1067">
+    </div>
+    <div class="glass__shade" aria-hidden="true"></div>
+
+    <div class="glass__inner">
+      <p class="mono kicker">SCENE 02 — 玻璃场景 / GLASS</p>
+      <h2 class="h2">一间房，<br>先有<em>光</em>，再有形。</h2>
+      <p class="glass__lede">
+        我把灯光调到 2700K，把材料摊在桌上，看它一整天怎么变。
+        玻璃卡片背后是真实的空间；卡片里是我给这个空间的三条底线。
+      </p>
+
+      <div class="glass__cards" id="glassCards">
+        <article class="glass-card" data-tilt>
+          <span class="mono">01 / 材料 · MATERIAL</span>
+          <h3>68 种样本</h3>
+          <p>回收纸板、菌丝体、软木、水磨石、黄麻、拉丝铝——切片、编号、记录成本与回收路径。</p>
+        </article>
+        <article class="glass-card" data-tilt>
+          <span class="mono">02 / 色彩 · COLOR</span>
+          <h3>24 组配比</h3>
+          <p>在 2700K 与 5000K 两种光下同时看同一组色，只保留两边都成立的对比。</p>
+        </article>
+        <article class="glass-card" data-tilt>
+          <span class="mono">03 / 光 · LIGHT</span>
+          <h3>一道灯槽</h3>
+          <p>整间房只留一道荧光绿：其余交给织物、阴影和一点陶土色。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 03 项目网格 ===================== -->
+  <section class="works" id="scene-works">
+    <div class="works__head">
+      <p class="mono kicker">SCENE 03 — 项目 / SELECTED WORKS</p>
+      <h2 class="h2">四个做过的<br>小空间与小实验</h2>
+      <p class="works__hint mono">点击任意项目 → 右侧展开详情</p>
+    </div>
+
+    <div class="grid" id="grid">
+      <button class="work" type="button" data-work="0" aria-label="查看作品：苔痕客厅">
+        <div class="work__media">
+          <img src="assets/04-taihen-living.jpg" alt="苔痕客厅：暖色客厅里植物与木色家具" width="1600" height="1200" loading="lazy">
+          <span class="work__idx mono">01</span>
+        </div>
+        <div class="work__meta">
+          <h3>苔痕客厅 <em>Mossy Living</em></h3>
+          <p>32㎡ 出租屋软装改造，绿压进织物与阴影，只在灯槽留一道荧光绿。</p>
+          <span class="work__tag mono">室内软装 · 2025</span>
+        </div>
+      </button>
+
+      <button class="work" type="button" data-work="1" aria-label="查看作品：材料标本室">
+        <div class="work__media">
+          <img src="assets/05-material-linen.jpg" alt="材料标本室：亚麻与陶土色靠枕的织物细节" width="1600" height="2400" loading="lazy">
+          <span class="work__idx mono">02</span>
+        </div>
+        <div class="work__meta">
+          <h3>材料标本室 <em>Specimen Room</em></h3>
+          <p>68 种回收与低耗材料统一切片，做成可抽拉的样板盒，标注成本与回收方式。</p>
+          <span class="work__tag mono">材料实验 · 2025</span>
+        </div>
+      </button>
+
+      <button class="work" type="button" data-work="2" aria-label="查看作品：色彩夹">
+        <div class="work__media">
+          <img src="assets/06-color-rug.jpg" alt="色彩夹：卷起的纹样织物，暖米与灰绿叠压" width="1600" height="2140" loading="lazy">
+          <span class="work__idx mono">03</span>
+        </div>
+        <div class="work__meta">
+          <h3>色彩夹 <em>Color Deck</em></h3>
+          <p>24 组低照度配比实验，用样板叠压记录相邻色在弱光下如何互相污染。</p>
+          <span class="work__tag mono">色彩研究 · 2025</span>
+        </div>
+      </button>
+
+      <button class="work" type="button" data-work="3" aria-label="查看作品：十一张板">
+        <div class="work__media">
+          <img src="assets/07-board-shelf.jpg" alt="十一张板：木色搁架与墙面的层叠构造" width="1600" height="1200" loading="lazy">
+          <span class="work__idx mono">04</span>
+        </div>
+        <div class="work__meta">
+          <h3>十一张板 <em>Eleven Sheets</em></h3>
+          <p>瓦楞纸板加菌丝体填充的一凳一几：全插接、无胶，可拆成十一张平板。</p>
+          <span class="work__tag mono">可持续设计 · 2024</span>
+        </div>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================== 04 拼贴 ===================== -->
+  <section class="collage" id="scene-collage">
+    <div class="collage__head">
+      <p class="mono kicker">SCENE 04 — 拼贴 / COLLAGE</p>
+      <h2 class="h2">把找过的<br>颜色钉在墙上</h2>
+    </div>
+
+    <div class="collage__stage" id="collage">
+      <figure class="snip s1" data-parallax="0.08">
+        <img src="assets/01-hero-amber-living.jpg" alt="暖橙灯下的客厅一角" width="1600" height="1600" loading="lazy">
+        <figcaption class="mono">AMBER 2700K</figcaption>
+      </figure>
+      <figure class="snip s2" data-parallax="0.16">
+        <img src="assets/09-rattan-corner.jpg" alt="藤编与木色构成的角落" width="1600" height="2844" loading="lazy">
+        <figcaption class="mono">RATTAN / 2025</figcaption>
+      </figure>
+      <figure class="snip s3" data-parallax="0.05">
+        <img src="assets/03-hero-orange-sofa.jpg" alt="橙色沙发的织物纹理" width="1600" height="1600" loading="lazy">
+        <figcaption class="mono">TERRA #FF7A47</figcaption>
+      </figure>
+      <figure class="snip s4" data-parallax="0.20">
+        <img src="assets/02-hero-wood-room.jpg" alt="木色墙面与家具的室内" width="1600" height="844" loading="lazy">
+        <figcaption class="mono">GRAIN / OAK</figcaption>
+      </figure>
+      <figure class="snip s5" data-parallax="0.12">
+        <img src="assets/05-material-linen.jpg" alt="亚麻与陶土色靠枕" width="1600" height="2400" loading="lazy">
+        <figcaption class="mono">LINEN + RUST</figcaption>
+      </figure>
+      <p class="collage__note mono">— 材料板实拍 / MATERIAL BOARD · 2025 —</p>
+    </div>
+  </section>
+
+  <!-- ===================== 05 联系 · 分栏 ===================== -->
+  <section class="contact" id="scene-contact">
+    <div class="contact__left">
+      <p class="mono kicker">SCENE 05 — 联系 / CONTACT</p>
+      <h2 class="h2 h2--big">想聊材料与光，<br>或者一起做点<br><em>有温度</em>的空间？</h2>
+      <p class="contact__lede">写信给我，或者直接加微信。附件里放两张你现在的空间，我会回一份材料与光的建议。</p>
+    </div>
+
+    <div class="contact__right">
+      <a class="contact__mail" href="mailto:songshixua_2026@qq.com">
+        <span class="mono">EMAIL</span>
+        songshixua_2026@qq.com
+      </a>
+
+      <dl class="contact__list">
+        <div class="row">
+          <dt class="mono">WECHAT</dt>
+          <dd>
+            <button class="copy" type="button" id="copyWechat" data-copy="song_sx_studio">song_sx_studio</button>
+            <span class="mono copy-hint" id="copyHint">点击复制</span>
+          </dd>
+        </div>
+        <div class="row"><dt class="mono">BASE</dt><dd>南京 · 中国<small>江浙沪可到场，其余远程</small></dd></div>
+        <div class="row"><dt class="mono">OPEN TO</dt><dd>软装实习 · 材料研究助理<small>每周可投入 3 天以上</small></dd></div>
+        <div class="row"><dt class="mono">NOTE</dt><dd>作品与数据为课程作业演示占位</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span class="mono">© 2026 宋世绚 · SONG SHIXUAN</span>
+  <span class="mono">课程作业「AI 辅助个人可分享网页设计」· v2 电影感版</span>
+  <a class="mono" href="#scene-hero">回到开场 ↑</a>
+</footer>
+
+<!-- ===================== 灯箱（右侧半屏） ===================== -->
+<div class="lightbox" id="lightbox" hidden>
+  <div class="lightbox__scrim" data-close></div>
+  <aside class="lightbox__panel" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <header class="lightbox__top">
+      <span class="mono" id="lbIndex">01 / 04</span>
+      <button class="lightbox__close" type="button" id="lbClose" aria-label="关闭详情">关闭 ✕</button>
+    </header>
+
+    <figure class="lightbox__figure">
+      <img id="lbImage" src="assets/04-taihen-living.jpg" alt="" width="1600" height="1200">
+    </figure>
+
+    <div class="lightbox__body">
+      <h3 id="lbTitle">苔痕客厅</h3>
+      <p class="mono" id="lbTag">室内软装 · 2025</p>
+      <p id="lbDesc"></p>
+      <ul class="lightbox__points" id="lbPoints"></ul>
+
+      <div class="lightbox__nav">
+        <button type="button" id="lbPrev" class="ghost">← 上一个</button>
+        <button type="button" id="lbNext" class="ghost">下一个 →</button>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
