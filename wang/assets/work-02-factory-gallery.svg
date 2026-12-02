@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="旧砖厂房改造展陈空间插画：砖墙、钢桁架与白色展墙">
+  <defs>
+    <linearGradient id="g2floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9BFA8"/>
+      <stop offset="1" stop-color="#B6AA90"/>
+    </linearGradient>
+    <linearGradient id="g2light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF6DF" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FFF6DF" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="g2brick" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A9603F"/>
+      <stop offset="1" stop-color="#8E4E33"/>
+    </linearGradient>
+    <pattern id="brick" width="48" height="24" patternUnits="userSpaceOnUse">
+      <rect width="48" height="24" fill="none"/>
+      <rect x="0" y="0" width="46" height="10" fill="#B06A48" opacity="0.9"/>
+      <rect x="24" y="12" width="46" height="10" fill="#A76142" opacity="0.9"/>
+      <rect x="-24" y="12" width="46" height="10" fill="#A76142" opacity="0.9"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="900" fill="#E9E2D2"/>
+
+  <!-- side brick walls in perspective -->
+  <polygon points="0,0 250,120 250,690 0,900" fill="url(#g2brick)"/>
+  <polygon points="0,0 250,120 250,690 0,900" fill="url(#brick)" opacity="0.55"/>
+  <polygon points="1200,0 950,120 950,690 1200,900" fill="url(#g2brick)"/>
+  <polygon points="1200,0 950,120 950,690 1200,900" fill="url(#brick)" opacity="0.55"/>
+
+  <!-- back wall -->
+  <rect x="250" y="120" width="700" height="570" fill="#DED5C1"/>
+  <rect x="250" y="120" width="700" height="570" fill="url(#brick)" opacity="0.18"/>
+  <rect x="470" y="230" width="260" height="300" fill="#F2EDE0" opacity="0.9"/>
+  <rect x="470" y="230" width="260" height="300" fill="none" stroke="#B0A48A" stroke-width="3"/>
+
+  <!-- roof truss -->
+  <g stroke="#3A3B34" fill="none">
+    <line x1="0" y1="0" x2="250" y2="120" stroke-width="10"/>
+    <line x1="1200" y1="0" x2="950" y2="120" stroke-width="10"/>
+    <line x1="250" y1="120" x2="950" y2="120" stroke-width="10"/>
+    <path d="M250 120 L 400 40 L 550 120 L 700 40 L 850 120 L 950 60" stroke-width="5" opacity="0.8"/>
+    <g stroke-width="3" opacity="0.55">
+      <line x1="400" y1="40" x2="400" y2="120"/>
+      <line x1="550" y1="66" x2="550" y2="120"/>
+      <line x1="700" y1="40" x2="700" y2="120"/>
+      <line x1="850" y1="80" x2="850" y2="120"/>
+    </g>
+  </g>
+
+  <!-- floor -->
+  <rect x="0" y="690" width="1200" height="210" fill="url(#g2floor)"/>
+  <g stroke="#A2937A" stroke-width="1" opacity="0.4">
+    <line x1="250" y1="690" x2="0" y2="900"/>
+    <line x1="420" y1="690" x2="300" y2="900"/>
+    <line x1="600" y1="690" x2="600" y2="900"/>
+    <line x1="780" y1="690" x2="900" y2="900"/>
+    <line x1="950" y1="690" x2="1200" y2="900"/>
+    <line x1="0" y1="740" x2="1200" y2="740"/>
+    <line x1="0" y1="806" x2="1200" y2="806"/>
+  </g>
+
+  <!-- light beams -->
+  <g fill="url(#g2light)">
+    <polygon points="356,120 470,120 360,690 200,690"/>
+    <polygon points="700,120 790,120 800,690 660,690"/>
+  </g>
+
+  <!-- white display partitions -->
+  <g>
+    <rect x="300" y="330" width="130" height="290" fill="#F7F3E8"/>
+    <rect x="300" y="330" width="130" height="290" fill="none" stroke="#C1B6A0" stroke-width="2"/>
+    <rect x="322" y="368" width="86" height="120" fill="#D9CFB8"/>
+    <rect x="322" y="512" width="60" height="8" fill="#B7AB92"/>
+    <rect x="322" y="530" width="86" height="8" fill="#B7AB92"/>
+
+    <rect x="770" y="352" width="150" height="268" fill="#F7F3E8"/>
+    <rect x="770" y="352" width="150" height="268" fill="none" stroke="#C1B6A0" stroke-width="2"/>
+    <rect x="794" y="386" width="102" height="140" fill="#D3C8AF"/>
+    <rect x="794" y="548" width="70" height="8" fill="#B7AB92"/>
+  </g>
+
+  <!-- hanging lamps -->
+  <g>
+    <line x1="470" y1="120" x2="470" y2="238" stroke="#3A3B34" stroke-width="2"/>
+    <circle cx="470" cy="246" r="14" fill="#4A4B41"/>
+    <circle cx="470" cy="246" r="34" fill="#FFEFC6" opacity="0.35"/>
+    <line x1="730" y1="120" x2="730" y2="238" stroke="#3A3B34" stroke-width="2"/>
+    <circle cx="730" cy="246" r="14" fill="#4A4B41"/>
+    <circle cx="730" cy="246" r="34" fill="#FFEFC6" opacity="0.35"/>
+  </g>
+
+  <!-- bench -->
+  <g>
+    <rect x="330" y="700" width="420" height="22" fill="#A98457"/>
+    <rect x="330" y="700" width="420" height="8" fill="#BE9A6C"/>
+    <rect x="366" y="722" width="16" height="52" fill="#7A5D3B"/>
+    <rect x="700" y="722" width="16" height="52" fill="#7A5D3B"/>
+  </g>
+
+  <!-- visitor silhouette -->
+  <g fill="#2F302A" opacity="0.88">
+    <circle cx="836" cy="646" r="14"/>
+    <path d="M822 663 h28 l7 78 h-13 l-5 -42 -5 42 h-13 z"/>
+    <path d="M825 741 l8 34 h10 l-2 -34 z"/>
+    <path d="M848 741 l10 34 h10 l-7 -34 z"/>
+  </g>
+
+  <!-- dust motes -->
+  <g fill="#FFF8E6" opacity="0.65">
+    <circle cx="420" cy="300" r="2.4"/>
+    <circle cx="452" cy="420" r="1.8"/>
+    <circle cx="388" cy="520" r="2.2"/>
+    <circle cx="676" cy="360" r="2"/>
+    <circle cx="712" cy="470" r="1.6"/>
+  </g>
+</svg>
