@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="社区口袋公园设计插画：弯曲木坐凳、碎石铺地与中央多干乔木">
+  <defs>
+    <linearGradient id="p1sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7F1E1"/>
+      <stop offset="1" stop-color="#EFE5CE"/>
+    </linearGradient>
+    <linearGradient id="p1ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DCD3BC"/>
+      <stop offset="1" stop-color="#CFC4A8"/>
+    </linearGradient>
+    <linearGradient id="p1bench" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B98F5D"/>
+      <stop offset="1" stop-color="#9A7446"/>
+    </linearGradient>
+    <pattern id="p1gravel" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r="0.8" fill="#BCAD8E" opacity="0.65"/>
+      <circle cx="7" cy="8" r="0.7" fill="#C4B596" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#p1sky)"/>
+
+  <!-- back buildings -->
+  <g>
+    <rect x="0" y="150" width="270" height="420" fill="#E2D8C0"/>
+    <rect x="270" y="222" width="150" height="348" fill="#D9CEB5"/>
+    <rect x="880" y="176" width="320" height="394" fill="#E0D6BE"/>
+    <rect x="760" y="254" width="120" height="316" fill="#D6CBB1"/>
+    <g fill="#C3B696" opacity="0.85">
+      <rect x="26" y="196" width="42" height="58"/>
+      <rect x="96" y="196" width="42" height="58"/>
+      <rect x="166" y="196" width="42" height="58"/>
+      <rect x="26" y="300" width="42" height="58"/>
+      <rect x="96" y="300" width="42" height="58"/>
+      <rect x="166" y="300" width="42" height="58"/>
+      <rect x="26" y="404" width="42" height="58"/>
+      <rect x="96" y="404" width="42" height="58"/>
+      <rect x="910" y="216" width="46" height="60"/>
+      <rect x="988" y="216" width="46" height="60"/>
+      <rect x="1066" y="216" width="46" height="60"/>
+      <rect x="910" y="322" width="46" height="60"/>
+      <rect x="988" y="322" width="46" height="60"/>
+      <rect x="1066" y="322" width="46" height="60"/>
+    </g>
+  </g>
+
+  <!-- ground -->
+  <rect x="0" y="570" width="1200" height="330" fill="url(#p1ground)"/>
+  <rect x="0" y="570" width="1200" height="330" fill="url(#p1gravel)"/>
+
+  <!-- curved seating deck -->
+  <path d="M60 806 C 240 688 470 656 640 686 C 820 718 1010 768 1150 794 L 1150 824 C 1010 798 820 748 640 716 C 470 686 240 718 60 836 Z" fill="url(#p1bench)"/>
+  <path d="M60 806 C 240 688 470 656 640 686 C 820 718 1010 768 1150 794 L 1150 800 C 1010 774 820 724 640 692 C 470 662 240 694 60 812 Z" fill="#D2A874" opacity="0.85"/>
+  <g stroke="#7E5E39" stroke-width="2" opacity="0.45" fill="none">
+    <path d="M60 814 C 240 696 470 664 640 694 C 820 726 1010 776 1150 802"/>
+    <path d="M60 824 C 240 706 470 674 640 704 C 820 736 1010 786 1150 812"/>
+  </g>
+  <path d="M60 806 C 240 688 470 656 640 686 C 820 718 1010 768 1150 794" fill="none" stroke="#6E5030" stroke-width="3.5" opacity="0.55"/>
+  <path d="M60 848 C 250 730 470 698 640 728 C 820 760 1000 810 1150 836 L 1150 848 C 1000 822 820 772 640 740 C 470 710 250 742 60 860 Z" fill="#8C7B5C" opacity="0.16"/>
+
+  <!-- central multi-stem tree -->
+  <g>
+    <ellipse cx="600" cy="620" rx="150" ry="26" fill="#B7A98C" opacity="0.35"/>
+    <g stroke="#6D5738" stroke-linecap="round" fill="none">
+      <path d="M600 616 C 596 540 588 470 566 402" stroke-width="17"/>
+      <path d="M606 616 C 616 540 634 472 664 414" stroke-width="14"/>
+      <path d="M598 616 C 586 556 560 512 528 486" stroke-width="10"/>
+    </g>
+    <g fill="#7C8B5A">
+      <ellipse cx="560" cy="378" rx="86" ry="58"/>
+      <ellipse cx="668" cy="392" rx="74" ry="50"/>
+      <ellipse cx="612" cy="326" rx="96" ry="62"/>
+      <ellipse cx="520" cy="470" rx="52" ry="34"/>
+      <ellipse cx="700" cy="300" rx="48" ry="32"/>
+    </g>
+    <g fill="#8FA06A" opacity="0.85">
+      <ellipse cx="586" cy="342" rx="52" ry="32"/>
+      <ellipse cx="648" cy="368" rx="40" ry="26"/>
+      <ellipse cx="534" cy="398" rx="34" ry="22"/>
+    </g>
+  </g>
+
+  <!-- low planting beds -->
+  <g fill="#8FA06A">
+    <ellipse cx="160" cy="712" rx="70" ry="20"/>
+    <ellipse cx="250" cy="700" rx="46" ry="14"/>
+    <ellipse cx="960" cy="700" rx="80" ry="22"/>
+    <ellipse cx="1060" cy="716" rx="52" ry="16"/>
+  </g>
+  <g stroke="#5F6B43" stroke-width="3" stroke-linecap="round" opacity="0.9">
+    <line x1="150" y1="704" x2="144" y2="662"/>
+    <line x1="190" y1="700" x2="196" y2="654"/>
+    <line x1="960" y1="692" x2="952" y2="648"/>
+    <line x1="1004" y1="696" x2="1012" y2="650"/>
+  </g>
+
+  <!-- people -->
+  <g fill="#3B3B34">
+    <g opacity="0.9">
+      <circle cx="300" cy="742" r="12"/>
+      <path d="M288 757 h24 l6 66 h-11 l-4 -36 -4 36 h-11 z"/>
+      <path d="M291 823 l7 34 h9 l-2 -34 z"/>
+      <path d="M311 823 l9 34 h8 l-6 -34 z"/>
+    </g>
+    <g opacity="0.7">
+      <circle cx="842" cy="716" r="9"/>
+      <path d="M833 728 h18 l4 46 h-8 l-3 -24 -3 24 h-8 z"/>
+      <path d="M835 774 l4 24 h6 l-1 -24 z"/>
+      <path d="M848 774 l6 24 h6 l-4 -24 z"/>
+    </g>
+    <g opacity="0.55">
+      <circle cx="898" cy="700" r="7"/>
+      <path d="M891 710 h14 l3 36 h-6 l-2 -18 -2 18 h-6 z"/>
+    </g>
+  </g>
+
+  <!-- dappled light -->
+  <g fill="#FBF3DE" opacity="0.35">
+    <ellipse cx="330" cy="790" rx="90" ry="22"/>
+    <ellipse cx="880" cy="812" rx="110" ry="26"/>
+  </g>
+</svg>
