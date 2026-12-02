@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="滨水景观小品插画：木板步道、水位线锈钢环与芦苇">
+  <defs>
+    <linearGradient id="w3sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF4E4"/>
+      <stop offset="1" stop-color="#F0E4C9"/>
+    </linearGradient>
+    <linearGradient id="w3water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BFC7B4"/>
+      <stop offset="0.5" stop-color="#ADB8A6"/>
+      <stop offset="1" stop-color="#98A594"/>
+    </linearGradient>
+    <linearGradient id="w3rust" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C1714A"/>
+      <stop offset="1" stop-color="#9E5836"/>
+    </linearGradient>
+    <linearGradient id="w3deck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C4A072"/>
+      <stop offset="1" stop-color="#A5814F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#w3sky)"/>
+  <circle cx="240" cy="170" r="70" fill="#FDF6E0" opacity="0.9"/>
+
+  <!-- far bank -->
+  <g opacity="0.9">
+    <rect x="0" y="330" width="1200" height="62" fill="#CBC3AC"/>
+    <path d="M0 330 L 120 300 L 260 330 L 420 306 L 600 330 L 760 302 L 940 332 L 1200 306 L 1200 340 L 0 340 Z" fill="#B8AF95"/>
+    <g fill="#8C9A6E" opacity="0.85">
+      <ellipse cx="120" cy="330" rx="54" ry="12"/>
+      <ellipse cx="330" cy="326" rx="40" ry="10"/>
+      <ellipse cx="880" cy="330" rx="60" ry="13"/>
+      <ellipse cx="1080" cy="326" rx="44" ry="10"/>
+    </g>
+  </g>
+
+  <!-- water -->
+  <rect x="0" y="392" width="1200" height="200" fill="url(#w3water)"/>
+  <g stroke="#93A08F" stroke-width="2" opacity="0.55">
+    <line x1="70" y1="440" x2="330" y2="440"/>
+    <line x1="420" y1="468" x2="700" y2="468"/>
+    <line x1="760" y1="432" x2="1010" y2="432"/>
+    <line x1="150" y1="512" x2="470" y2="512"/>
+    <line x1="600" y1="540" x2="900" y2="540"/>
+    <line x1="980" y1="500" x2="1180" y2="500"/>
+    <line x1="60" y1="572" x2="300" y2="572"/>
+  </g>
+  <g stroke="#F7F2E0" stroke-width="2" opacity="0.5">
+    <line x1="360" y1="452" x2="560" y2="452"/>
+    <line x1="820" y1="486" x2="1010" y2="486"/>
+    <line x1="180" y1="556" x2="330" y2="556"/>
+  </g>
+
+  <!-- boardwalk -->
+  <polygon points="0,700 1200,640 1200,900 0,900" fill="url(#w3deck)"/>
+  <g stroke="#8A6C42" stroke-width="2.4" opacity="0.7">
+    <line x1="0" y1="722" x2="1200" y2="662"/>
+    <line x1="0" y1="751" x2="1200" y2="691"/>
+    <line x1="0" y1="783" x2="1200" y2="723"/>
+    <line x1="0" y1="820" x2="1200" y2="760"/>
+    <line x1="0" y1="862" x2="1200" y2="802"/>
+  </g>
+  <g stroke="#8A6C42" stroke-width="2" opacity="0.5">
+    <line x1="180" y1="704" x2="200" y2="900"/>
+    <line x1="480" y1="690" x2="500" y2="900"/>
+    <line x1="780" y1="676" x2="800" y2="900"/>
+    <line x1="1080" y1="660" x2="1100" y2="900"/>
+  </g>
+
+  <!-- steel ring sculpture -->
+  <g>
+    <ellipse cx="700" cy="560" rx="196" ry="64" fill="none" stroke="url(#w3rust)" stroke-width="16" transform="rotate(-8 700 560)"/>
+    <ellipse cx="700" cy="470" rx="158" ry="52" fill="none" stroke="#B46742" stroke-width="12" opacity="0.9" transform="rotate(-8 700 470)"/>
+    <ellipse cx="700" cy="386" rx="118" ry="38" fill="none" stroke="#C0714A" stroke-width="9" opacity="0.8" transform="rotate(-8 700 386)"/>
+    <rect x="640" y="600" width="14" height="96" fill="#8F6B44"/>
+    <rect x="746" y="600" width="14" height="96" fill="#8F6B44"/>
+  </g>
+
+  <!-- watermark markers -->
+  <g stroke="#5C6650" stroke-width="2.6" opacity="0.75">
+    <line x1="60" y1="392" x2="60" y2="470"/>
+    <line x1="46" y1="404" x2="74" y2="404"/>
+    <line x1="46" y1="436" x2="74" y2="436"/>
+  </g>
+
+  <!-- reeds -->
+  <g stroke="#6E7C52" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M250 700 C 246 640 240 600 236 566"/>
+    <path d="M272 698 C 274 636 280 600 286 566"/>
+    <path d="M296 696 C 292 644 284 610 280 580"/>
+    <path d="M960 684 C 956 630 950 596 944 562"/>
+    <path d="M984 682 C 986 628 992 594 998 560"/>
+    <path d="M1008 680 C 1004 634 998 604 994 576"/>
+  </g>
+  <g fill="#8A9668">
+    <ellipse cx="236" cy="562" rx="6" ry="18" transform="rotate(-8 236 562)"/>
+    <ellipse cx="286" cy="562" rx="6" ry="18" transform="rotate(6 286 562)"/>
+    <ellipse cx="280" cy="576" rx="5" ry="15" transform="rotate(-4 280 576)"/>
+    <ellipse cx="944" cy="558" rx="6" ry="18" transform="rotate(-8 944 558)"/>
+    <ellipse cx="998" cy="556" rx="6" ry="18" transform="rotate(6 998 556)"/>
+    <ellipse cx="994" cy="572" rx="5" ry="15" transform="rotate(-4 994 572)"/>
+  </g>
+
+  <!-- railing -->
+  <g stroke="#5A5C4C" stroke-width="5" opacity="0.85">
+    <line x1="0" y1="664" x2="1200" y2="604"/>
+    <line x1="120" y1="658" x2="120" y2="700"/>
+    <line x1="420" y1="644" x2="420" y2="688"/>
+    <line x1="720" y1="630" x2="720" y2="676"/>
+    <line x1="1020" y1="616" x2="1020" y2="662"/>
+  </g>
+
+  <!-- figures -->
+  <g fill="#33362E" opacity="0.85">
+    <g>
+      <circle cx="430" cy="702" r="12"/>
+      <path d="M418 717 h24 l6 66 h-11 l-4 -36 -4 36 h-11 z"/>
+      <path d="M421 783 l7 34 h9 l-2 -34 z"/>
+      <path d="M441 783 l9 34 h8 l-6 -34 z"/>
+    </g>
+    <g opacity="0.6">
+      <circle cx="486" cy="712" r="9"/>
+      <path d="M477 724 h18 l4 46 h-8 l-3 -24 -3 24 h-8 z"/>
+      <path d="M479 770 l4 24 h6 l-1 -24 z"/>
+      <path d="M492 770 l6 24 h6 l-4 -24 z"/>
+    </g>
+  </g>
+</svg>
